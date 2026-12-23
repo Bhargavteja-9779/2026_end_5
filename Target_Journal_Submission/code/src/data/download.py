@@ -19,12 +19,12 @@ def fetch_moleculenet(cfg, prov):
         b = _get(c["url"]); p = os.path.join(RAW, f"{name}.csv"); open(p, "wb").write(b)
         prov[name] = dict(source=c["url"], sha256=hashlib.sha256(b).hexdigest(), bytes=len(b), retrieved=datetime.datetime.now(datetime.timezone.utc).isoformat())
 
-def fetch_chembl_target(tid):
+def fetch_chembl_target(tid, std_type="IC50"):
     base = "https://www.ebi.ac.uk/chembl/api/data/"
     meta = json.loads(_get(base + f"target/{tid}.json"))
     rows, offset = [], 0
     while True:
-        q = urllib.parse.urlencode({"target_chembl_id": tid, "standard_type": "IC50", "standard_relation": "=", "standard_units": "nM",
+        q = urllib.parse.urlencode({"target_chembl_id": tid, "standard_type": std_type, "standard_relation": "=", "standard_units": "nM",
                                     "pchembl_value__isnull": "false", "limit": 1000, "offset": offset,
                                     "only": "molecule_chembl_id,canonical_smiles,pchembl_value,assay_chembl_id,data_validity_comment,potential_duplicate,document_chembl_id"})
         d = json.loads(_get(base + "activity.json?" + q))
@@ -33,11 +33,11 @@ def fetch_chembl_target(tid):
         offset += 1000; print(tid, "page", offset // 1000, flush=True)
     return tid, meta["pref_name"], meta.get("organism"), meta.get("target_type"), rows
 
-def fetch_chembl(cfg, prov):
+def fetch_chembl(cfg, prov, std_type="IC50"):
     with ThreadPoolExecutor(8) as ex:
-        for tid, name, org, ttype, rows in ex.map(fetch_chembl_target, cfg["chembl_targets"]):
+        for tid, name, org, ttype, rows in ex.map(lambda t: fetch_chembl_target(t, std_type), cfg["chembl_targets"]):
             b = json.dumps(rows).encode(); p = os.path.join(RAW, f"chembl_{tid}.json"); open(p, "wb").write(b)
-            prov[f"chembl_{tid}"] = dict(source="https://www.ebi.ac.uk/chembl/api/data/activity", pref_name=name, organism=org, target_type=ttype,
+            prov[f"chembl_{tid}"] = dict(standard_type=std_type, source="https://www.ebi.ac.uk/chembl/api/data/activity", pref_name=name, organism=org, target_type=ttype,
                                          n_records=len(rows), sha256=hashlib.sha256(b).hexdigest(), retrieved=datetime.datetime.now(datetime.timezone.utc).isoformat())
             print(tid, name, org, ttype, len(rows), flush=True)
 

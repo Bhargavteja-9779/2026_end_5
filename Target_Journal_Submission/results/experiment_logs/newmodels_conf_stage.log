@@ -1,0 +1,62 @@
+datasets: ['chembl_CHEMBL1824', 'chembl_CHEMBL230', 'chembl_CHEMBL244', 'chembl_CHEMBL251', 'chembl_CHEMBL325', 'chembl_CHEMBL4005']
+chembl_CHEMBL1824_s0.npz trained 1.1s
+chembl_CHEMBL1824_s1.npz trained 1.0s
+chembl_CHEMBL1824_s2.npz trained 0.9s
+chembl_CHEMBL1824_s3.npz trained 1.1s
+chembl_CHEMBL1824_s4.npz trained 1.0s
+chembl_CHEMBL230_s0.npz trained 1.7s
+chembl_CHEMBL230_s1.npz trained 1.6s
+chembl_CHEMBL230_s2.npz trained 1.9s
+chembl_CHEMBL230_s3.npz trained 1.7s
+chembl_CHEMBL230_s4.npz trained 1.9s
+chembl_CHEMBL244_s0.npz trained 1.0s
+chembl_CHEMBL244_s1.npz trained 1.1s
+chembl_CHEMBL244_s2.npz trained 1.0s
+chembl_CHEMBL244_s3.npz trained 1.1s
+chembl_CHEMBL244_s4.npz trained 1.0s
+chembl_CHEMBL251_s0.npz trained 0.7s
+chembl_CHEMBL251_s1.npz trained 0.6s
+chembl_CHEMBL251_s2.npz trained 0.6s
+chembl_CHEMBL251_s3.npz trained 0.6s
+chembl_CHEMBL251_s4.npz trained 0.7s
+chembl_CHEMBL325_s0.npz trained 4.8s
+chembl_CHEMBL325_s1.npz trained 3.9s
+chembl_CHEMBL325_s2.npz trained 4.2s
+chembl_CHEMBL325_s3.npz trained 4.0s
+chembl_CHEMBL325_s4.npz trained 4.1s
+chembl_CHEMBL4005_s0.npz trained 3.0s
+chembl_CHEMBL4005_s1.npz trained 2.7s
+chembl_CHEMBL4005_s2.npz trained 2.8s
+chembl_CHEMBL4005_s3.npz trained 2.7s
+chembl_CHEMBL4005_s4.npz trained 2.8s
+coverage chembl_CHEMBL1824 s0: 1 groups, 2s
+coverage chembl_CHEMBL1824 s1: 1 groups, 2s
+coverage chembl_CHEMBL1824 s2: 1 groups, 2s
+coverage chembl_CHEMBL1824 s3: 1 groups, 2s
+coverage chembl_CHEMBL1824 s4: 1 groups, 2s
+coverage chembl_CHEMBL230 s0: 1 groups, 2s
+coverage chembl_CHEMBL230 s1: 1 groups, 2s
+coverage chembl_CHEMBL230 s2: 1 groups, 2s
+coverage chembl_CHEMBL230 s3: 1 groups, 2s
+coverage chembl_CHEMBL230 s4: 1 groups, 2s
+coverage chembl_CHEMBL244 s0: 1 groups, 2s
+coverage chembl_CHEMBL244 s1: 1 groups, 2s
+coverage chembl_CHEMBL244 s2: 1 groups, 2s
+coverage chembl_CHEMBL244 s3: 1 groups, 2s
+coverage chembl_CHEMBL244 s4: 1 groups, 2s
+coverage chembl_CHEMBL251 s0: 1 groups, 2s
+coverage chembl_CHEMBL251 s1: 1 groups, 2s
+coverage chembl_CHEMBL251 s2: 1 groups, 2s
+coverage chembl_CHEMBL251 s3: 1 groups, 2s
+coverage chembl_CHEMBL251 s4: 1 groups, 2s
+coverage chembl_CHEMBL325 s0: 1 groups, 2s
+coverage chembl_CHEMBL325 s1: 1 groups, 2s
+coverage chembl_CHEMBL325 s2: 1 groups, 2s
+coverage chembl_CHEMBL325 s3: 1 groups, 2s
+coverage chembl_CHEMBL325 s4: 1 groups, 2s
+coverage chembl_CHEMBL4005 s0: 1 groups, 2s
+coverage chembl_CHEMBL4005 s1: 1 groups, 2s
+coverage chembl_CHEMBL4005 s2: 1 groups, 2s
+coverage chembl_CHEMBL4005 s3: 1 groups, 2s
+coverage chembl_CHEMBL4005 s4: 1 groups, 2s
+stage done

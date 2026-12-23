@@ -1,0 +1,6 @@
+Setting,Datasets,Molecule bootstrap,"Cluster-robust t, uncalibrated","Cluster-robust t, calibrated","Jackknife, calibrated"
+"Ki datasets, five original models",6,74.2,86.6,95.4 (min 93.0),95.4 (min 93.3)
+"SVR and ExtraTrees, original datasets (k fitted here)",11,74.5,84.7,94.4 (min 89.2),94.3 (min 87.0)
+"SVR and ExtraTrees, confirmatory datasets",6,73.0,86.2,95.2 (min 93.2),95.4 (min 93.7)
+"SVR and ExtraTrees, Ki datasets",6,73.7,86.3,95.4 (min 92.9),95.3 (min 93.2)
+"SVR and ExtraTrees, the 12 datasets not used to fit k",12,,,95.3 (min 92.9),95.3 (min 93.2)

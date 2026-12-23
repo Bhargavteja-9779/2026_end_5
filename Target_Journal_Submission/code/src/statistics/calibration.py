@@ -29,8 +29,10 @@ def k_table(R):
                              cov_uncalibrated=float(np.mean([(R[(d, m, me)] <= 1.0).mean() for d in kd])), cov_lodo_mean=float(np.mean(lod)), cov_lodo_min=float(np.min(lod)), frac_datasets_ge90=float(np.mean(np.array(lod) >= 0.90))))
     return pd.DataFrame(rows)
 
-def apply_to(cov_dir, ktab):
-    R = ratios(cov_dir); rows = []
+def apply_to(cov_dir, ktab): return apply_R(ratios(cov_dir), ktab)
+
+def apply_R(R, ktab):
+    rows = []
     for me in SYM:
         for m in sorted({k[1] for k in R}):
             kk = ktab[(ktab.method == me) & (ktab.m == m)]

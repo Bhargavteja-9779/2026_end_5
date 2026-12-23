@@ -12,3 +12,8 @@ code/results_confirm/coverage/
 code/results_confirm/predictions/
 code/data/processed_confirm/*.npz
 code/data/raw/chembl_CHEMBL1824.json
+code/results_ki/coverage/
+code/results_ki/predictions/
+code/results_newmodels_*/coverage/
+code/results_newmodels_*/predictions/
+code/data/processed_ki/*.npz

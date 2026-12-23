@@ -1,0 +1,112 @@
+datasets: ['bace', 'chembl_CHEMBL203', 'chembl_CHEMBL206', 'chembl_CHEMBL217', 'chembl_CHEMBL220', 'chembl_CHEMBL240', 'chembl_CHEMBL279', 'chembl_CHEMBL2971', 'chembl_CHEMBL301', 'esol', 'lipophilicity']
+bace_s0.npz trained 0.9s
+bace_s1.npz trained 0.7s
+bace_s2.npz trained 0.8s
+bace_s3.npz trained 0.8s
+bace_s4.npz trained 0.7s
+chembl_CHEMBL203_s0.npz trained 4.6s
+chembl_CHEMBL203_s1.npz trained 4.1s
+chembl_CHEMBL203_s2.npz trained 3.6s
+chembl_CHEMBL203_s3.npz trained 3.9s
+chembl_CHEMBL203_s4.npz trained 4.2s
+chembl_CHEMBL206_s0.npz trained 1.6s
+chembl_CHEMBL206_s1.npz trained 1.3s
+chembl_CHEMBL206_s2.npz trained 1.3s
+chembl_CHEMBL206_s3.npz trained 1.2s
+chembl_CHEMBL206_s4.npz trained 1.3s
+chembl_CHEMBL217_s0.npz trained 0.5s
+chembl_CHEMBL217_s1.npz trained 0.5s
+chembl_CHEMBL217_s2.npz trained 0.5s
+chembl_CHEMBL217_s3.npz trained 0.5s
+chembl_CHEMBL217_s4.npz trained 0.5s
+chembl_CHEMBL220_s0.npz trained 2.6s
+chembl_CHEMBL220_s1.npz trained 2.4s
+chembl_CHEMBL220_s2.npz trained 2.4s
+chembl_CHEMBL220_s3.npz trained 2.4s
+chembl_CHEMBL220_s4.npz trained 2.5s
+chembl_CHEMBL240_s0.npz trained 4.2s
+chembl_CHEMBL240_s1.npz trained 3.8s
+chembl_CHEMBL240_s2.npz trained 3.6s
+chembl_CHEMBL240_s3.npz trained 4.2s
+chembl_CHEMBL240_s4.npz trained 3.9s
+chembl_CHEMBL279_s0.npz trained 4.2s
+chembl_CHEMBL279_s1.npz trained 3.5s
+chembl_CHEMBL279_s2.npz trained 4.2s
+chembl_CHEMBL279_s3.npz trained 3.6s
+chembl_CHEMBL279_s4.npz trained 4.2s
+chembl_CHEMBL2971_s0.npz trained 3.9s
+chembl_CHEMBL2971_s1.npz trained 3.9s
+chembl_CHEMBL2971_s2.npz trained 3.6s
+chembl_CHEMBL2971_s3.npz trained 3.5s
+chembl_CHEMBL2971_s4.npz trained 4.0s
+chembl_CHEMBL301_s0.npz trained 0.9s
+chembl_CHEMBL301_s1.npz trained 0.9s
+chembl_CHEMBL301_s2.npz trained 0.8s
+chembl_CHEMBL301_s3.npz trained 0.9s
+chembl_CHEMBL301_s4.npz trained 0.8s
+esol_s0.npz trained 0.7s
+esol_s1.npz trained 0.6s
+esol_s2.npz trained 0.6s
+esol_s3.npz trained 0.5s
+esol_s4.npz trained 0.6s
+lipophilicity_s0.npz trained 2.0s
+lipophilicity_s1.npz trained 1.7s
+lipophilicity_s2.npz trained 1.9s
+lipophilicity_s3.npz trained 1.9s
+lipophilicity_s4.npz trained 1.8s
+coverage bace s0: 1 groups, 2s
+coverage bace s1: 1 groups, 2s
+coverage bace s2: 1 groups, 2s
+coverage bace s3: 1 groups, 2s
+coverage bace s4: 1 groups, 2s
+coverage chembl_CHEMBL203 s0: 1 groups, 2s
+coverage chembl_CHEMBL203 s1: 1 groups, 2s
+coverage chembl_CHEMBL203 s2: 1 groups, 2s
+coverage chembl_CHEMBL203 s3: 1 groups, 1s
+coverage chembl_CHEMBL203 s4: 1 groups, 2s
+coverage chembl_CHEMBL206 s0: 1 groups, 2s
+coverage chembl_CHEMBL206 s1: 1 groups, 2s
+coverage chembl_CHEMBL206 s2: 1 groups, 2s
+coverage chembl_CHEMBL206 s3: 1 groups, 2s
+coverage chembl_CHEMBL206 s4: 1 groups, 2s
+coverage chembl_CHEMBL217 s0: 1 groups, 2s
+coverage chembl_CHEMBL217 s1: 1 groups, 1s
+coverage chembl_CHEMBL217 s2: 1 groups, 2s
+coverage chembl_CHEMBL217 s3: 1 groups, 2s
+coverage chembl_CHEMBL217 s4: 1 groups, 2s
+coverage chembl_CHEMBL220 s0: 1 groups, 2s
+coverage chembl_CHEMBL220 s1: 1 groups, 2s
+coverage chembl_CHEMBL220 s2: 1 groups, 2s
+coverage chembl_CHEMBL220 s3: 1 groups, 2s
+coverage chembl_CHEMBL220 s4: 1 groups, 2s
+coverage chembl_CHEMBL240 s0: 1 groups, 2s
+coverage chembl_CHEMBL240 s1: 1 groups, 2s
+coverage chembl_CHEMBL240 s2: 1 groups, 1s
+coverage chembl_CHEMBL240 s3: 1 groups, 2s
+coverage chembl_CHEMBL240 s4: 1 groups, 1s
+coverage chembl_CHEMBL279 s0: 1 groups, 2s
+coverage chembl_CHEMBL279 s1: 1 groups, 2s
+coverage chembl_CHEMBL279 s2: 1 groups, 2s
+coverage chembl_CHEMBL279 s3: 1 groups, 2s
+coverage chembl_CHEMBL279 s4: 1 groups, 2s
+coverage chembl_CHEMBL2971 s0: 1 groups, 2s
+coverage chembl_CHEMBL2971 s1: 1 groups, 2s
+coverage chembl_CHEMBL2971 s2: 1 groups, 2s
+coverage chembl_CHEMBL2971 s3: 1 groups, 2s
+coverage chembl_CHEMBL2971 s4: 1 groups, 2s
+coverage chembl_CHEMBL301 s0: 1 groups, 2s
+coverage chembl_CHEMBL301 s1: 1 groups, 2s
+coverage chembl_CHEMBL301 s2: 1 groups, 1s
+coverage chembl_CHEMBL301 s3: 1 groups, 2s
+coverage chembl_CHEMBL301 s4: 1 groups, 2s
+coverage esol s0: 1 groups, 2s
+coverage esol s1: 1 groups, 2s
+coverage esol s2: 1 groups, 2s
+coverage esol s3: 1 groups, 1s
+coverage esol s4: 1 groups, 2s
+coverage lipophilicity s0: 1 groups, 1s
+coverage lipophilicity s1: 1 groups, 2s
+coverage lipophilicity s2: 1 groups, 1s
+coverage lipophilicity s3: 1 groups, 2s
+coverage lipophilicity s4: 1 groups, 2s
+stage done

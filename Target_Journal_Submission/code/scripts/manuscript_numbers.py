@@ -132,6 +132,21 @@ def compute():
         x = gf[gf.clusters == c_]; N[f"fs_{t_}_deff"] = f"{x.deff_cr.median():.2f}"; N[f"fs_{t_}_deff_min"] = f"{x.deff_cr.min():.2f}"; N[f"fs_{t_}_deff_max"] = f"{x.deff_cr.max():.2f}"; N[f"fs_{t_}_icc"] = f"{x.icc.median():.2f}"
         N[f"fs_{t_}_gt12"] = f"{(x.deff_cr > 1.2).sum()}"; N[f"fs_{t_}_neff"] = f"{(x.n_eff / x.n_test).median():.2f}"
     N["fs_ntest_min"] = int(gf.n_test.min()); N["fs_ntest_max"] = int(gf.n_test.max()); N["fs_ntest_med"] = f"{gf.n_test.median():.0f}"
+    # ---- Amendment 5: Ki datasets and new model families
+    EX = json.load(open(os.path.join(ROOT, "results_ext", "extension.json"))); ki = EX["ki"]; nm = EX["newmodels"]
+    aki = [r for r in json.load(open(os.path.join(ROOT, "data", "processed_ki", "DATA_AUDIT.json"))) if "n_final" in r]
+    N["ki_n"] = ki["n"]; N["ki_names"] = ", ".join(short(d) for d in ki["datasets"]); N["ki_mols"] = f"{sum(r['n_final'] for r in aki):,}"
+    for me in ("mol_boot", "mol_t", "clu_boot", "clu_cr_t", "clu_jack_t"):
+        N[f"ki_cov_{me}"] = p1(ki["cov20"][me]); N[f"ki_min_{me}"] = p1(ki["ds_range20"][me][0]); N[f"ki_max_{me}"] = p1(ki["ds_range20"][me][1])
+    N["ki_lo_mol_boot"], N["ki_hi_mol_boot"] = p1(ki["ci20"]["mol_boot"][0]), p1(ki["ci20"]["mol_boot"][1])
+    for me, t_ in (("clu_cr_t", "cr"), ("clu_jack_t", "jk")): N[f"ki_cal_{t_}"] = p1(ki["cal20"][me]["mean"]); N[f"ki_calmin_{t_}"] = p1(ki["cal20"][me]["min"])
+    N["ki_icc"] = f"{ki['icc']:.2f}"; N["ki_deff"] = f"{ki['deff']:.2f}"
+    for e in ("E1", "E2", "E3"): N["ex_" + e] = "held" if EX[e] else "did not hold"
+    N["nm_n"] = nm["n"]
+    for me in ("mol_boot", "clu_boot", "clu_cr_t", "clu_jack_t"): N[f"nm_cov_{me}"] = p1(nm["cov20"][me])
+    for ser in ("svr", "et"): N[f"nm_{ser}_mol_boot"] = p1(nm["cov20_by_model"][ser]["mol_boot"]); N[f"nm_{ser}_clu_cr_t"] = p1(nm["cov20_by_model"][ser]["clu_cr_t"])
+    N["nm_cal_cr"] = p1(nm["cal20"]["clu_cr_t"]["mean"]); N["nm_calmin_cr"] = p1(nm["cal20"]["clu_cr_t"]["min"]); N["nm_cal_jk"] = p1(nm["cal20"]["clu_jack_t"]["mean"]); N["nm_calmin_jk"] = p1(nm["cal20"]["clu_jack_t"]["min"])
+    nf = nm["not_fitted"]; N["nm_nf_n"] = nf["n"]; N["nm_nf_cr"] = p1(nf["cal_cr_t"]); N["nm_nf_crmin"] = p1(nf["cal_cr_t_min"]); N["nm_nf_jk"] = p1(nf["cal_jk"]); N["nm_nf_jkmin"] = p1(nf["cal_jk_min"])
     return N
 if __name__ == "__main__":
     import sys; sys.path.insert(0, ROOT); N = compute(); print(len(N), "numbers"); print({k: N[k] for k in list(N)[:6]})

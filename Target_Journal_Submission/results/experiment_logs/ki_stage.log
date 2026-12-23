@@ -1,0 +1,114 @@
+CHEMBL234 page 1
+CHEMBL214 page 1
+CHEMBL205 page 1
+CHEMBL224 page 1
+CHEMBL233 page 1
+CHEMBL228 page 1
+CHEMBL233 page 2
+CHEMBL233 page 3
+CHEMBL234 page 2
+CHEMBL214 page 2
+CHEMBL224 page 2
+CHEMBL205 page 2
+CHEMBL234 page 3
+CHEMBL214 page 3
+CHEMBL228 page 2
+CHEMBL233 page 4
+CHEMBL224 page 3
+CHEMBL214 page 4
+CHEMBL228 page 3
+CHEMBL205 page 3
+CHEMBL233 page 5
+CHEMBL234 page 4
+CHEMBL214 page 5
+CHEMBL205 page 4
+CHEMBL224 page 4
+CHEMBL233 page 6
+CHEMBL234 page 5
+CHEMBL214 page 6
+CHEMBL205 page 5
+CHEMBL224 page 5
+CHEMBL234 page 6
+CHEMBL205 page 6
+CHEMBL224 page 6
+CHEMBL234 page 7
+CHEMBL205 page 7
+CHEMBL234 page 8
+CHEMBL205 page 8
+CHEMBL205 page 9
+CHEMBL205 page 10
+CHEMBL205 page 11
+CHEMBL205 Carbonic anhydrase 2 Homo sapiens SINGLE PROTEIN 11050
+CHEMBL214 5-hydroxytryptamine receptor 1A Homo sapiens SINGLE PROTEIN 6256
+CHEMBL224 5-hydroxytryptamine receptor 2A Homo sapiens SINGLE PROTEIN 6323
+CHEMBL228 Sodium-dependent serotonin transporter Homo sapiens SINGLE PROTEIN 3394
+CHEMBL233 Mu-type opioid receptor Homo sapiens SINGLE PROTEIN 6787
+CHEMBL234 D(3) dopamine receptor Homo sapiens SINGLE PROTEIN 8253
+{'dataset': 'chembl_CHEMBL205', 'n_final': 7465}
+{'dataset': 'chembl_CHEMBL214', 'n_final': 4671}
+{'dataset': 'chembl_CHEMBL224', 'n_final': 4466}
+{'dataset': 'chembl_CHEMBL228', 'n_final': 2494}
+{'dataset': 'chembl_CHEMBL233', 'n_final': 5217}
+{'dataset': 'chembl_CHEMBL234', 'n_final': 5440}
+datasets: ['chembl_CHEMBL205', 'chembl_CHEMBL214', 'chembl_CHEMBL224', 'chembl_CHEMBL228', 'chembl_CHEMBL233', 'chembl_CHEMBL234']
+chembl_CHEMBL205_s0.npz trained 9.8s
+chembl_CHEMBL205_s1.npz trained 16.8s
+chembl_CHEMBL205_s2.npz trained 11.0s
+chembl_CHEMBL205_s3.npz trained 17.7s
+chembl_CHEMBL205_s4.npz trained 24.2s
+chembl_CHEMBL214_s0.npz trained 7.7s
+chembl_CHEMBL214_s1.npz trained 7.1s
+chembl_CHEMBL214_s2.npz trained 7.2s
+chembl_CHEMBL214_s3.npz trained 11.0s
+chembl_CHEMBL214_s4.npz trained 13.3s
+chembl_CHEMBL224_s0.npz trained 7.1s
+chembl_CHEMBL224_s1.npz trained 6.5s
+chembl_CHEMBL224_s2.npz trained 6.8s
+chembl_CHEMBL224_s3.npz trained 6.5s
+chembl_CHEMBL224_s4.npz trained 7.2s
+chembl_CHEMBL228_s0.npz trained 5.1s
+chembl_CHEMBL228_s1.npz trained 4.5s
+chembl_CHEMBL228_s2.npz trained 6.2s
+chembl_CHEMBL228_s3.npz trained 5.7s
+chembl_CHEMBL228_s4.npz trained 6.1s
+chembl_CHEMBL233_s0.npz trained 9.8s
+chembl_CHEMBL233_s1.npz trained 7.2s
+chembl_CHEMBL233_s2.npz trained 9.1s
+chembl_CHEMBL233_s3.npz trained 9.0s
+chembl_CHEMBL233_s4.npz trained 14.3s
+chembl_CHEMBL234_s0.npz trained 7.1s
+chembl_CHEMBL234_s1.npz trained 8.7s
+chembl_CHEMBL234_s2.npz trained 7.2s
+chembl_CHEMBL234_s3.npz trained 7.2s
+chembl_CHEMBL234_s4.npz trained 10.4s
+coverage chembl_CHEMBL205 s0: 15 groups, 116s
+coverage chembl_CHEMBL205 s1: 13 groups, 89s
+coverage chembl_CHEMBL205 s2: 13 groups, 88s
+coverage chembl_CHEMBL205 s3: 13 groups, 89s
+coverage chembl_CHEMBL205 s4: 13 groups, 93s
+coverage chembl_CHEMBL214 s0: 15 groups, 99s
+coverage chembl_CHEMBL214 s1: 13 groups, 80s
+coverage chembl_CHEMBL214 s2: 13 groups, 85s
+coverage chembl_CHEMBL214 s3: 13 groups, 76s
+coverage chembl_CHEMBL214 s4: 13 groups, 74s
+coverage chembl_CHEMBL224 s0: 15 groups, 89s
+coverage chembl_CHEMBL224 s1: 13 groups, 76s
+coverage chembl_CHEMBL224 s2: 13 groups, 67s
+coverage chembl_CHEMBL224 s3: 13 groups, 68s
+coverage chembl_CHEMBL224 s4: 13 groups, 70s
+coverage chembl_CHEMBL228 s0: 15 groups, 89s
+coverage chembl_CHEMBL228 s1: 13 groups, 65s
+coverage chembl_CHEMBL228 s2: 13 groups, 75s
+coverage chembl_CHEMBL228 s3: 13 groups, 64s
+coverage chembl_CHEMBL228 s4: 13 groups, 78s
+coverage chembl_CHEMBL233 s0: 15 groups, 83s
+coverage chembl_CHEMBL233 s1: 13 groups, 74s
+coverage chembl_CHEMBL233 s2: 13 groups, 74s
+coverage chembl_CHEMBL233 s3: 13 groups, 80s
+coverage chembl_CHEMBL233 s4: 13 groups, 72s
+coverage chembl_CHEMBL234 s0: 15 groups, 86s
+coverage chembl_CHEMBL234 s1: 13 groups, 71s
+coverage chembl_CHEMBL234 s2: 13 groups, 64s
+coverage chembl_CHEMBL234 s3: 13 groups, 64s
+coverage chembl_CHEMBL234 s4: 13 groups, 60s
+stage done

@@ -1,0 +1,62 @@
+{
+ "chembl_CHEMBL205": {
+  "standard_type": "Ki",
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "Carbonic anhydrase 2",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 11050,
+  "sha256": "48716041599bec5d6782d080aef01d566088abaf2f2c8c0f88194e7c2871b912",
+  "retrieved": "2026-12-23T11:45:18.186861+00:00"
+ },
+ "chembl_CHEMBL214": {
+  "standard_type": "Ki",
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "5-hydroxytryptamine receptor 1A",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 6256,
+  "sha256": "411c9e93ed875faeea637bf9f0e672b0c44b8656d67f3013379d091d23353950",
+  "retrieved": "2026-12-23T11:45:18.197804+00:00"
+ },
+ "chembl_CHEMBL224": {
+  "standard_type": "Ki",
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "5-hydroxytryptamine receptor 2A",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 6323,
+  "sha256": "b608305380a43b1c00c9d8a6cc8967279769fef9c12d81a2fc4bf8472721f3a0",
+  "retrieved": "2026-12-23T11:45:18.207880+00:00"
+ },
+ "chembl_CHEMBL228": {
+  "standard_type": "Ki",
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "Sodium-dependent serotonin transporter",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 3394,
+  "sha256": "40c6071a6133f367965dff5c97ee8f09a98a463971ff0af7fb7c112cd310046e",
+  "retrieved": "2026-12-23T11:45:18.213086+00:00"
+ },
+ "chembl_CHEMBL233": {
+  "standard_type": "Ki",
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "Mu-type opioid receptor",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 6787,
+  "sha256": "1e3e4d742c77bf0ffbdfc20ca6cdf56ebdd17c93ae10e01bfb32ce8a6d4c05e0",
+  "retrieved": "2026-12-23T11:45:18.222759+00:00"
+ },
+ "chembl_CHEMBL234": {
+  "standard_type": "Ki",
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "D(3) dopamine receptor",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 8253,
+  "sha256": "2695227fcf45fb8241469d22665d34cd796a768160c358e9813d298640c9c6f8",
+  "retrieved": "2026-12-23T11:45:18.234398+00:00"
+ }
+}

@@ -31,6 +31,13 @@ for c, lab in (("scaffold", "Bemis&ndash;Murcko scaffold"), ("butina_d04", "Buti
     x = g[g.clusters == c]
     rows.append([lab, f"{x.n_test.median():.0f}", f"{x.n_clusters.median():.0f}", f"{x.singleton_frac.median():.2f}", f"{x.icc.median():.2f}", f"{x.deff_cr.median():.2f}", f"{x.deff_cr.min():.2f}&ndash;{x.deff_cr.max():.2f}", f"{(x.n_eff / x.n_test).median():.2f}"])
 pd.DataFrame(rows, columns=["Clusters", "Test molecules (median)", "Clusters (median)", "Singleton fraction", "ICC (median)", "DEFF (median)", "DEFF range over datasets", "n_eff / n (median)"]).to_csv(os.path.join(TAB, "table10_fixed_split.csv"), index=False)
+# Table 10: transfer to Ki data and to new model families
+EX = json.load(open(os.path.join(ROOT, "results_ext", "extension.json"))); ki = EX["ki"]; nm = EX["newmodels"]; rows = []
+rows.append(["Ki datasets, five original models", ki["n"], pct(ki["cov20"]["mol_boot"]), pct(ki["cov20"]["clu_cr_t"]), f"{pct(ki['cal20']['clu_cr_t']['mean'])} (min {pct(ki['cal20']['clu_cr_t']['min'])})", f"{pct(ki['cal20']['clu_jack_t']['mean'])} (min {pct(ki['cal20']['clu_jack_t']['min'])})"])
+for grp, lab in (("orig", "SVR and ExtraTrees, original datasets (k fitted here)"), ("conf", "SVR and ExtraTrees, confirmatory datasets"), ("ki", "SVR and ExtraTrees, Ki datasets")):
+    x = nm["by_group"][grp]; rows.append([lab, x["n"], pct(x["mol_boot"]), pct(x["clu_cr_t"]), f"{pct(x['cal_cr_t'])} (min {pct(x['cal_cr_t_min'])})", f"{pct(x['cal_jk'])} (min {pct(x['cal_jk_min'])})"])
+x = nm["not_fitted"]; rows.append(["SVR and ExtraTrees, the 12 datasets not used to fit k", x["n"], "", "", f"{pct(x['cal_cr_t'])} (min {pct(x['cal_cr_t_min'])})", f"{pct(x['cal_jk'])} (min {pct(x['cal_jk_min'])})"])
+pd.DataFrame(rows, columns=["Setting", "Datasets", "Molecule bootstrap", "Cluster-robust t, uncalibrated", "Cluster-robust t, calibrated", "Jackknife, calibrated"]).to_csv(os.path.join(TAB, "table11_extension.csv"), index=False)
 # Figure 8
 fig, ax = plt.subplots(1, 2, figsize=(9.2, 3.6), gridspec_kw=dict(width_ratios=[1, 1.15]))
 a = ax[0]; ms = ["mol_boot", "clu_boot", "clu_cr_t", "clu_jack_t"]; ys = np.arange(len(ms))[::-1]

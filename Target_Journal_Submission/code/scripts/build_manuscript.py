@@ -123,7 +123,7 @@ def load_table(name):
         return pd.DataFrame(rows, columns=["Analysis clusters", "Molecule bootstrap", "Molecule t", "Cluster bootstrap", "Cluster-robust t", "Cluster jackknife", "Median DEFF"])
     if name == "table_scorecard":
         return pd.DataFrame([[a, resolve(b), resolve(c)] for a, b, c in MT.SCORECARD], columns=["Hypothesis", "Pre-specified statement", "Outcome"])
-    d = pd.read_csv(os.path.join(TAB, name + ".csv"), dtype=(str if name in ("table8_confirmatory", "table9_calibration", "table10_fixed_split") else None))
+    d = pd.read_csv(os.path.join(TAB, name + ".csv"), dtype=(str if name in ("table8_confirmatory", "table9_calibration", "table10_fixed_split", "table11_extension") else None))
     if name == "table1_datasets":
         d = d.drop(columns=["Raw"], errors="ignore"); d["Unique"] = d["Unique"].map(lambda x: f"{int(x):,}" if pd.notna(x) else ""); d["Scaffolds"] = d["Scaffolds"].map(lambda x: "" if pd.isna(x) else f"{int(x):,}")
         d["Singleton_frac"] = d["Singleton_frac"].map(lambda x: "" if pd.isna(x) else f"{x:.2f}"); d["Largest_frac"] = d["Largest_frac"].map(lambda x: "" if pd.isna(x) else f"{x:.3f}")
