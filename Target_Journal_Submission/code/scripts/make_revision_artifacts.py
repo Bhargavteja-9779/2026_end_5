@@ -37,6 +37,10 @@ rows.append(["Ki datasets, five original models", ki["n"], pct(ki["cov20"]["mol_
 for grp, lab in (("orig", "SVR and ExtraTrees, original datasets (k fitted here)"), ("conf", "SVR and ExtraTrees, confirmatory datasets"), ("ki", "SVR and ExtraTrees, Ki datasets")):
     x = nm["by_group"][grp]; rows.append([lab, x["n"], pct(x["mol_boot"]), pct(x["clu_cr_t"]), f"{pct(x['cal_cr_t'])} (min {pct(x['cal_cr_t_min'])})", f"{pct(x['cal_jk'])} (min {pct(x['cal_jk_min'])})"])
 x = nm["not_fitted"]; rows.append(["SVR and ExtraTrees, the 12 datasets not used to fit k", x["n"], "", "", f"{pct(x['cal_cr_t'])} (min {pct(x['cal_cr_t_min'])})", f"{pct(x['cal_jk'])} (min {pct(x['cal_jk_min'])})"])
+E2 = json.load(open(os.path.join(ROOT, "results_ext", "extension2.json"))); aq = E2["aq"]; gn = E2["gnn"]
+rows.append(["AqSolDB (not ChEMBL), five original models; one dataset, mean over 25 model-seed cells", 1, pct(aq["cov20"]["mol_boot"]), pct(aq["cov20"]["clu_cr_t"]), pct(aq["cal20"]["clu_cr_t"]), pct(aq["cal20"]["clu_jack_t"])])
+rows.append(["Graph network (2 seeds), all datasets", gn["n"], pct(gn["cov20"]["mol_boot"]), pct(gn["cov20"]["clu_cr_t"]), f"{pct(gn['cal20']['clu_cr_t']['mean'])} (min {pct(gn['cal20']['clu_cr_t']['min'])})", f"{pct(gn['cal20']['clu_jack_t']['mean'])} (min {pct(gn['cal20']['clu_jack_t']['min'])})"])
+x = gn["not_fitted"]; rows.append(["Graph network (2 seeds), the 13 datasets not used to fit k", x["clu_cr_t"]["n"], "", "", f"{pct(x['clu_cr_t']['mean'])} (min {pct(x['clu_cr_t']['min'])})", f"{pct(x['clu_jack_t']['mean'])} (min {pct(x['clu_jack_t']['min'])})"])
 pd.DataFrame(rows, columns=["Setting", "Datasets", "Molecule bootstrap", "Cluster-robust t, uncalibrated", "Cluster-robust t, calibrated", "Jackknife, calibrated"]).to_csv(os.path.join(TAB, "table11_extension.csv"), index=False)
 # Figure 8
 fig, ax = plt.subplots(1, 2, figsize=(9.2, 3.6), gridspec_kw=dict(width_ratios=[1, 1.15]))

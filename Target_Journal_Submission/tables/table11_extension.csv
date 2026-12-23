@@ -4,3 +4,6 @@ Setting,Datasets,Molecule bootstrap,"Cluster-robust t, uncalibrated","Cluster-ro
 "SVR and ExtraTrees, confirmatory datasets",6,73.0,86.2,95.2 (min 93.2),95.4 (min 93.7)
 "SVR and ExtraTrees, Ki datasets",6,73.7,86.3,95.4 (min 92.9),95.3 (min 93.2)
 "SVR and ExtraTrees, the 12 datasets not used to fit k",12,,,95.3 (min 92.9),95.3 (min 93.2)
+"AqSolDB (not ChEMBL), five original models; one dataset, mean over 25 model-seed cells",1,80.8,85.6,93.8,94.5
+"Graph network (2 seeds), all datasets",24,73.5,86.0,95.0 (min 88.0),95.0 (min 85.0)
+"Graph network (2 seeds), the 13 datasets not used to fit k",13,,,94.9 (min 89.3),95.0 (min 90.0)

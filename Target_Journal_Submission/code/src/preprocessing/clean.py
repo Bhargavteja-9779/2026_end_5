@@ -19,7 +19,7 @@ def load_raw(name):
         n0 = len(df)
         df = df[df["potential_duplicate"].astype(str).isin(["0", "False", "None", "nan"]) & df["data_validity_comment"].isna()]
         return pd.DataFrame({"smiles": df["canonical_smiles"], "y": df["pchembl_value"].astype(float), "assay": df["assay_chembl_id"]}), n0
-    c = CFG["moleculenet"][name]
+    c = CFG["moleculenet"].get(name) or CFG["external"][name]
     df = pd.read_csv(os.path.join(RAW, name + ".csv"))
     return pd.DataFrame({"smiles": df[c["smiles"]], "y": df[c["label"]].astype(float), "assay": "NA"}), len(df)
 

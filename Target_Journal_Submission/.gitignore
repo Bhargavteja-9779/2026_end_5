@@ -17,3 +17,11 @@ code/results_ki/predictions/
 code/results_newmodels_*/coverage/
 code/results_newmodels_*/predictions/
 code/data/processed_ki/*.npz
+code/results_aq/coverage/
+code/results_aq/predictions/
+code/results_gnn_*/coverage/
+code/results_gnn_*/predictions/
+code/results_newmodels_aq/coverage/
+code/results_newmodels_aq/predictions/
+code/data/processed_aq/*.npz
+code/data/raw/aqsoldb.csv

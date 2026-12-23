@@ -114,3 +114,14 @@ Reason: the replication of Amendment 4 shares data source (ChEMBL IC50), measure
   * E2: on the Ki datasets, the cluster-robust t interval calibrated with k(20) from the original datasets covers between 92% and 97%; the same for the jackknife with its k(20).
   * E3: for svr and et on all datasets, molecule-bootstrap coverage < 90% and calibrated cluster-robust t coverage between 92% and 97%.
   Outcomes are reported whether or not they hold. If E2 or E3 fail, the manuscript will say that the calibration does not transfer.
+
+---
+## Amendment 6 (2026-12-23; written AFTER Amendment 5 results, BEFORE the external dataset was downloaded and BEFORE any neural network was trained) - non-ChEMBL data and a graph neural network
+Reason: remaining gaps after Amendment 5 are (i) all data except three MoleculeNet sets come from ChEMBL, (ii) no neural graph model. k(m) stays exactly as fitted on the original 11 datasets; nothing is refitted.
+* **External dataset (A1, A2).** AqSolDB curated aqueous solubility (logS; 9,982 compounds from several sources; file `results/data_curated.csv` of github.com/mcsorkun/AqSolDB, SMILES column `SMILES`, label `Solubility`), the same cleaning pipeline, 8000-molecule cap. Not ChEMBL and not a single-assay set. It overlaps chemically with ESOL (a MoleculeNet solubility set); this is disclosed, not corrected. Run with the five original models over the full m grid, and with svr and et at m = 20. It is ONE dataset: no dataset-level inference is made; results are summarised over its 25 (model x seed) cells for the five original models.
+  * A1: molecule-bootstrap coverage < 90% and uncalibrated cluster-robust t < 93% (mean over cells, m = 20).
+  * A2: cluster-robust t calibrated with the original-data k(20) covers between 92% and 97% (mean over cells).
+* **Graph neural network (G1, G2).** A message-passing network implemented in this repository (PyTorch, CPU): atom features (element one-hot over C,N,O,S,F,Cl,Br,I,P,other; degree; formal charge; hybridisation; aromatic; total Hs), bond features (type, conjugated, in ring), 3 message-passing layers with hidden size 128 and edge-conditioned sum aggregation, sum+mean readout, 2-layer MLP head, Adam lr 1e-3, weight decay 1e-5, batch size 64, 40 epochs, standardised labels, no early stopping and no tuning. Run on all datasets of Amendments 1-6 that pass the floor with split seeds 0 and 1 only (compute limit), headline cell only (m = 20, f <= 0.10), paired comparison not used.
+  * G1: over all datasets, molecule-bootstrap coverage < 90%.
+  * G2: calibrated cluster-robust t (k(20) from the original datasets) covers between 92% and 97% (mean over datasets), reported separately for the datasets not used to fit k.
+  Outcomes are reported whether or not they hold; if G2 fails the manuscript will say that the calibration does not transfer to graph networks.

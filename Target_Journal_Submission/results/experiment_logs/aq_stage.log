@@ -1,0 +1,13 @@
+[{'dataset': 'aqsoldb', 'n_raw_records': 9982, 'n_after_validity_filters': 9982, 'n_unparseable': 2, 'n_duplicate_records_merged': 808, 'median_label_range_within_duplicates': 0.3469872481999998, 'n_unique_molecules': 9172, 'subsampled_to': 8000, 'scaffold_n_clusters': 3880, 'scaffold_singleton_frac_of_clusters': 0.8768041237113402, 'scaffold_max_cluster_frac': 0.185625, 'butina_d04_n_clusters': 5167, 'butina_d04_singleton_frac_of_clusters': 0.799496806657635, 'butina_d04_max_cluster_frac': 0.008125, 'butina_d06_n_clusters': 2410, 'butina_d06_singleton_frac_of_clusters': 0.6153526970954357, 'butina_d06_max_cluster_frac': 0.028625, 'n_final': 8000, 'label_mean': -2.9485705608767874, 'label_sd': 2.343072979329457}]
+datasets: ['aqsoldb']
+aqsoldb_s0.npz trained 27.1s
+aqsoldb_s1.npz trained 11.0s
+aqsoldb_s2.npz trained 30.0s
+aqsoldb_s3.npz trained 8.0s
+aqsoldb_s4.npz trained 6.9s
+coverage aqsoldb s0: 15 groups, 64s
+coverage aqsoldb s1: 13 groups, 54s
+coverage aqsoldb s2: 13 groups, 57s
+coverage aqsoldb s3: 13 groups, 68s
+coverage aqsoldb s4: 13 groups, 64s
+stage done

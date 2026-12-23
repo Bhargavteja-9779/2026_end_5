@@ -1,0 +1,8 @@
+{
+ "aqsoldb": {
+  "source": "https://raw.githubusercontent.com/mcsorkun/AqSolDB/master/results/data_curated.csv",
+  "sha256": "363a42a4e4ea8e6039758146d34efdd95cde2da81c665316cacc1869e0a805ed",
+  "bytes": 3750252,
+  "retrieved": "2026-12-23T19:45:29.414171+00:00"
+ }
+}

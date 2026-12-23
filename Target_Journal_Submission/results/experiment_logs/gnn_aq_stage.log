@@ -1,0 +1,6 @@
+datasets: ['aqsoldb']
+aqsoldb_s0.npz trained 50.6s
+aqsoldb_s1.npz trained 46.1s
+coverage aqsoldb s0: 1 groups, 2s
+coverage aqsoldb s1: 1 groups, 2s
+stage done

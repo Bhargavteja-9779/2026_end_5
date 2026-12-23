@@ -1,0 +1,46 @@
+datasets: ['bace', 'chembl_CHEMBL203', 'chembl_CHEMBL206', 'chembl_CHEMBL217', 'chembl_CHEMBL220', 'chembl_CHEMBL240', 'chembl_CHEMBL279', 'chembl_CHEMBL2971', 'chembl_CHEMBL301', 'esol', 'lipophilicity']
+bace_s0.npz trained 15.1s
+bace_s1.npz trained 12.1s
+chembl_CHEMBL203_s0.npz trained 82.9s
+chembl_CHEMBL203_s1.npz trained 77.3s
+chembl_CHEMBL206_s0.npz trained 27.5s
+chembl_CHEMBL206_s1.npz trained 27.2s
+chembl_CHEMBL217_s0.npz trained 5.0s
+chembl_CHEMBL217_s1.npz trained 5.9s
+chembl_CHEMBL220_s0.npz trained 40.7s
+chembl_CHEMBL220_s1.npz trained 40.6s
+chembl_CHEMBL240_s0.npz trained 67.9s
+chembl_CHEMBL240_s1.npz trained 71.2s
+chembl_CHEMBL279_s0.npz trained 74.2s
+chembl_CHEMBL279_s1.npz trained 69.2s
+chembl_CHEMBL2971_s0.npz trained 70.4s
+chembl_CHEMBL2971_s1.npz trained 75.3s
+chembl_CHEMBL301_s0.npz trained 12.7s
+chembl_CHEMBL301_s1.npz trained 15.2s
+esol_s0.npz trained 4.8s
+esol_s1.npz trained 5.7s
+lipophilicity_s0.npz trained 30.1s
+lipophilicity_s1.npz trained 26.0s
+coverage bace s0: 1 groups, 2s
+coverage bace s1: 1 groups, 2s
+coverage chembl_CHEMBL203 s0: 1 groups, 2s
+coverage chembl_CHEMBL203 s1: 1 groups, 2s
+coverage chembl_CHEMBL206 s0: 1 groups, 2s
+coverage chembl_CHEMBL206 s1: 1 groups, 2s
+coverage chembl_CHEMBL217 s0: 1 groups, 2s
+coverage chembl_CHEMBL217 s1: 1 groups, 2s
+coverage chembl_CHEMBL220 s0: 1 groups, 2s
+coverage chembl_CHEMBL220 s1: 1 groups, 2s
+coverage chembl_CHEMBL240 s0: 1 groups, 2s
+coverage chembl_CHEMBL240 s1: 1 groups, 2s
+coverage chembl_CHEMBL279 s0: 1 groups, 2s
+coverage chembl_CHEMBL279 s1: 1 groups, 2s
+coverage chembl_CHEMBL2971 s0: 1 groups, 2s
+coverage chembl_CHEMBL2971 s1: 1 groups, 2s
+coverage chembl_CHEMBL301 s0: 1 groups, 2s
+coverage chembl_CHEMBL301 s1: 1 groups, 2s
+coverage esol s0: 1 groups, 2s
+coverage esol s1: 1 groups, 2s
+coverage lipophilicity s0: 1 groups, 2s
+coverage lipophilicity s1: 1 groups, 2s
+stage done

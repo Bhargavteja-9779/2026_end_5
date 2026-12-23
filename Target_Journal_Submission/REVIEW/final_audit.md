@@ -77,3 +77,9 @@ Selected: Journal of Chemical Information and Modeling (ACS). Scope fit is the b
 * Amendment 5 (hash recorded) was appended before six Ki-based ChEMBL targets were retrieved and before the SVR and ExtraTrees models were trained. E1, E2 and E3 all held: Ki data molecule bootstrap 74.2%, cluster-robust t 86.6%, calibrated 95.4% (lowest dataset 93.0%); new model families 94.9% calibrated over 23 datasets and 95.3% (lowest 92.9%) over the 12 datasets not used to fit k.
 * The manuscript now has Tables 1-11 and Figures 1-8, about 8,200 words with references, 37 PDF pages.
 * Determination unchanged (NOT READY): the blocking items are the 72-day cap, unverified journal metrics, and author-supplied details. Scientific rejection risk is lower than in round 11 but remains non-zero (moderate novelty, no neural models, ChEMBL-dominated data).
+
+## 12. Revision round 13 additions (see `review_13_external_gnn.md`)
+* Amendment 6 (hash recorded) pre-registered AqSolDB (non-ChEMBL) and a message-passing network before data retrieval and training. A1, A2, G1, G2 all held: AqSolDB calibrated cluster-robust t 93.8% at m = 20; graph network 95.0% over 24 datasets and 94.9% over the 13 not used to fit k.
+* Negative finding: on AqSolDB the calibration falls short at m = 80 (90.1%) and 160 (86.5%); recommendations now cover m up to about 40 only.
+* Manuscript: Tables 1-11, Figures 1-8, about 8,800 words with references, 39 PDF pages; JCIM length limits remain unverified and trimming may be needed.
+* Determination unchanged: not submittable by this agent until the submitting author completes the items in section 1.

@@ -147,6 +147,21 @@ def compute():
     for ser in ("svr", "et"): N[f"nm_{ser}_mol_boot"] = p1(nm["cov20_by_model"][ser]["mol_boot"]); N[f"nm_{ser}_clu_cr_t"] = p1(nm["cov20_by_model"][ser]["clu_cr_t"])
     N["nm_cal_cr"] = p1(nm["cal20"]["clu_cr_t"]["mean"]); N["nm_calmin_cr"] = p1(nm["cal20"]["clu_cr_t"]["min"]); N["nm_cal_jk"] = p1(nm["cal20"]["clu_jack_t"]["mean"]); N["nm_calmin_jk"] = p1(nm["cal20"]["clu_jack_t"]["min"])
     nf = nm["not_fitted"]; N["nm_nf_n"] = nf["n"]; N["nm_nf_cr"] = p1(nf["cal_cr_t"]); N["nm_nf_crmin"] = p1(nf["cal_cr_t_min"]); N["nm_nf_jk"] = p1(nf["cal_jk"]); N["nm_nf_jkmin"] = p1(nf["cal_jk_min"])
+    # ---- Amendment 6: AqSolDB and graph neural network
+    E2 = json.load(open(os.path.join(ROOT, "results_ext", "extension2.json"))); aq = E2["aq"]; gn = E2["gnn"]
+    aqa = [r for r in json.load(open(os.path.join(ROOT, "data", "processed_aq", "DATA_AUDIT.json"))) if "n_final" in r][0]
+    N["aq_mols"] = f"{aqa['n_final']:,}"; N["aq_raw"] = f"{aqa['n_unique_molecules']:,}"; N["aq_scaf"] = f"{aqa['scaffold_n_clusters']:,}"
+    for me in ("mol_boot", "clu_boot", "clu_cr_t", "clu_jack_t"): N[f"aq_cov_{me}"] = p1(aq["cov20"][me])
+    N["aq_icc"] = f"{aq['icc']:.2f}"; N["aq_deff"] = f"{aq['deff']:.2f}"; N["aq_cells"] = aq["n_cells"]
+    N["aq_cr_lo"], N["aq_cr_hi"] = p1(aq["cell_range20"]["clu_cr_t"][0]), p1(aq["cell_range20"]["clu_cr_t"][1])
+    for m_ in (5, 10, 20, 40, 80, 160): N[f"aq_cal_cr_{m_}"] = p1(aq["cal_by_m"]["clu_cr_t"][str(m_)]); N[f"aq_cal_jk_{m_}"] = p1(aq["cal_by_m"]["clu_jack_t"][str(m_)])
+    N["aq_cal_cr"] = N["aq_cal_cr_20"]; N["aq_cal_jk"] = N["aq_cal_jk_20"]; N["aq_svret_mol"] = p1(aq["svr_et_cov20"]["mol_boot"]); N["aq_svret_cal"] = p1(aq["svr_et_cal20"]["clu_cr_t"])
+    N["gnn_n"] = gn["n"]
+    for me in ("mol_boot", "clu_boot", "clu_cr_t", "clu_jack_t"): N[f"gnn_cov_{me}"] = p1(gn["cov20"][me])
+    N["gnn_lo_mol_boot"], N["gnn_hi_mol_boot"] = p1(gn["ci"]["mol_boot"][0]), p1(gn["ci"]["mol_boot"][1])
+    N["gnn_cal_cr"] = p1(gn["cal20"]["clu_cr_t"]["mean"]); N["gnn_calmin_cr"] = p1(gn["cal20"]["clu_cr_t"]["min"]); N["gnn_cal_jk"] = p1(gn["cal20"]["clu_jack_t"]["mean"]); N["gnn_calmin_jk"] = p1(gn["cal20"]["clu_jack_t"]["min"])
+    nfg = gn["not_fitted"]; N["gnn_nf_n"] = nfg["clu_cr_t"]["n"]; N["gnn_nf_cr"] = p1(nfg["clu_cr_t"]["mean"]); N["gnn_nf_crmin"] = p1(nfg["clu_cr_t"]["min"]); N["gnn_nf_jk"] = p1(nfg["clu_jack_t"]["mean"]); N["gnn_nf_jkmin"] = p1(nfg["clu_jack_t"]["min"])
+    for e in ("A1", "A2", "G1", "G2"): N["ex2_" + e] = "held" if E2[e] else "did not hold"
     return N
 if __name__ == "__main__":
     import sys; sys.path.insert(0, ROOT); N = compute(); print(len(N), "numbers"); print({k: N[k] for k in list(N)[:6]})

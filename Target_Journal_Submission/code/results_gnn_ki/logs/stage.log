@@ -1,0 +1,26 @@
+datasets: ['chembl_CHEMBL205', 'chembl_CHEMBL214', 'chembl_CHEMBL224', 'chembl_CHEMBL228', 'chembl_CHEMBL233', 'chembl_CHEMBL234']
+chembl_CHEMBL205_s0.npz trained 51.4s
+chembl_CHEMBL205_s1.npz trained 62.4s
+chembl_CHEMBL214_s0.npz trained 36.3s
+chembl_CHEMBL214_s1.npz trained 37.8s
+chembl_CHEMBL224_s0.npz trained 32.9s
+chembl_CHEMBL224_s1.npz trained 35.4s
+chembl_CHEMBL228_s0.npz trained 16.7s
+chembl_CHEMBL228_s1.npz trained 19.7s
+chembl_CHEMBL233_s0.npz trained 47.3s
+chembl_CHEMBL233_s1.npz trained 49.3s
+chembl_CHEMBL234_s0.npz trained 41.8s
+chembl_CHEMBL234_s1.npz trained 43.0s
+coverage chembl_CHEMBL205 s0: 1 groups, 3s
+coverage chembl_CHEMBL205 s1: 1 groups, 2s
+coverage chembl_CHEMBL214 s0: 1 groups, 2s
+coverage chembl_CHEMBL214 s1: 1 groups, 2s
+coverage chembl_CHEMBL224 s0: 1 groups, 2s
+coverage chembl_CHEMBL224 s1: 1 groups, 2s
+coverage chembl_CHEMBL228 s0: 1 groups, 2s
+coverage chembl_CHEMBL228 s1: 1 groups, 2s
+coverage chembl_CHEMBL233 s0: 1 groups, 2s
+coverage chembl_CHEMBL233 s1: 1 groups, 2s
+coverage chembl_CHEMBL234 s0: 1 groups, 2s
+coverage chembl_CHEMBL234 s1: 1 groups, 2s
+stage done

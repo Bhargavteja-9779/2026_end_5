@@ -21,7 +21,12 @@ def run_cell(args):
     preds, times = [], {}
     for mn in model_names:
         set_seed(cfg["master_seed"] + seed)
-        m = Model(mn, cfg["model_params"][mn], seed=cfg["master_seed"] + seed).fit(fp[tr], desc[tr], y[tr]); p = m.predict(fp[po], desc[po])
+        if mn == "gnn":
+            from src.models.gnn import GNN, featurise
+            if "graphs" not in locals(): graphs = featurise(d["smiles"].values)
+            m = GNN(cfg["model_params"][mn], seed=cfg["master_seed"] + seed).fit([graphs[i] for i in tr], y[tr]); p = m.predict([graphs[i] for i in po])
+        else:
+            m = Model(mn, cfg["model_params"][mn], seed=cfg["master_seed"] + seed).fit(fp[tr], desc[tr], y[tr]); p = m.predict(fp[po], desc[po])
         preds.append(p); times[mn] = dict(fit_s=m.fit_time, predict_s=m.pred_time, n_train=len(tr), n_pool=len(po))
     np.savez_compressed(out, pool_idx=po, train_idx=tr, y=y[po], preds=np.stack(preds), models=np.array(model_names), scaffold=d["scaffold"].values[po],
                         butina_d04=d["butina_d04"].values[po], butina_d06=d["butina_d06"].values[po], y_train_mean=y[tr].mean(), y_sd=y.std())

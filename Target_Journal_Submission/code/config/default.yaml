@@ -8,11 +8,13 @@ moleculenet:
   lipophilicity: {url: "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/Lipophilicity.csv", smiles: smiles, label: exp}
   freesolv:     {url: "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/SAMPL.csv", smiles: smiles, label: expt}
   bace:         {url: "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/bace.csv", smiles: mol, label: pIC50}
+external:
+  aqsoldb: {url: "https://raw.githubusercontent.com/mcsorkun/AqSolDB/master/results/data_curated.csv", smiles: SMILES, label: Solubility}   # Amendment 6
 chembl_targets: [CHEMBL203, CHEMBL217, CHEMBL240, CHEMBL301, CHEMBL2971, CHEMBL206, CHEMBL220, CHEMBL279]
 chembl_targets_confirm: [CHEMBL1824, CHEMBL4005, CHEMBL325, CHEMBL251, CHEMBL230, CHEMBL244]   # Amendment 4 (confirmatory set; run via scripts/run_confirmatory.py)
 chembl_targets_ki: [CHEMBL205, CHEMBL214, CHEMBL224, CHEMBL228, CHEMBL233, CHEMBL234]   # Amendment 5 (Ki records; scripts/run_stage.py)
 models: [ridge, rf, lgbm, mlp, knn]
-models_extra: [svr, et]    # Amendment 5, run only via scripts/run_stage.py
+models_extra: [svr, et, gnn]    # Amendment 5, run only via scripts/run_stage.py
 model_params:                      # fixed a priori; NOT tuned on any pool (pre-registration)
   ridge: {alpha: 10.0}
   rf:    {n_estimators: 200, max_features: sqrt, min_samples_leaf: 1}
@@ -21,6 +23,7 @@ model_params:                      # fixed a priori; NOT tuned on any pool (pre-
   knn:   {k: 5}
   svr:   {C: 5.0, epsilon: 0.1}
   et:    {n_estimators: 300, max_features: 0.3, min_samples_leaf: 1}
+  gnn:   {hidden: 128, layers: 3, lr: 0.001, weight_decay: 0.00001, batch: 64, epochs: 40}
 pairs: [[rf, lgbm], [rf, ridge], [knn, rf], [lgbm, mlp]]   # pre-specified model pairs for paired comparison
 m_grid: [5, 10, 20, 40, 80, 160]
 B: 500
