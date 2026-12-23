@@ -3,7 +3,7 @@ import os, sys, json, time, numpy as np, pandas as pd
 from concurrent.futures import ProcessPoolExecutor
 from src.common import load_config, rng_for, set_seed, detect_hardware, ROOT, RESULTS
 from src.models.zoo import Model
-PROC, PRED = os.path.join(ROOT, "data", "processed"), os.path.join(RESULTS, "predictions")
+PROC, PRED = os.path.join(ROOT, "data", os.environ.get("CAE_PROC", "processed")), os.path.join(RESULTS, "predictions")
 
 def split_clusters(scaf, frac, rng):
     u = np.unique(scaf); perm = rng.permutation(u); ntr = int(round(frac * len(u)))

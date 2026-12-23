@@ -9,7 +9,7 @@ from rdkit.Chem.Scaffolds import MurckoScaffold
 from rdkit.ML.Cluster import Butina
 RDLogger.DisableLog("rdApp.*")
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-RAW, PROC = os.path.join(ROOT, "data", "raw"), os.path.join(ROOT, "data", "processed")
+RAW, PROC = os.path.join(ROOT, "data", "raw"), os.path.join(ROOT, "data", os.environ.get("CAE_PROC", "processed"))
 CFG = yaml.safe_load(open(os.path.join(ROOT, "config", "default.yaml")))
 
 def load_raw(name):

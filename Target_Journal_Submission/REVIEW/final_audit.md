@@ -1,6 +1,6 @@
 # Final audit, rejection-risk report and determination
 
-Date of audit: 2026-12-23. Author of all work and of this audit: the autonomous AI research agent. Nothing here is independent human review.
+Date of audit: 2026-12-23 (updated after revision round 11: confirmatory replication, calibration, fixed-split diagnostic). Author of all work and of this audit: the autonomous AI research agent. Nothing here is independent human review.
 
 ## 1. Determination
 
@@ -19,10 +19,10 @@ If the user accepts items 1-2 and completes 3-4, the manuscript could go forward
 
 | Risk | Level | Why | Mitigation done | Residual |
 |---|---|---|---|---|
-| Insufficient novelty | **High** | Statistical tools are classical; contribution is empirical measurement. Related JCIM 2025 papers on evaluation protocols exist. | Reframed honestly; negative control; magnitude on chemical data; open code | Cannot be removed by editing |
-| Ecological validity (random-cluster test sets vs fixed scaffold splits) | **High** | Estimand mismatch; no experiment on a published deterministic split | Negative control; limitation; conditional wording | Open; first item for a revision |
-| Post hoc components (jackknife, negative control, error concentration, LODO) | Medium | Added after seeing results | Labelled everywhere; pre-specified results reported first; old arrays reproduced exactly | Reviewers may discount them |
-| Small dataset count (11) and conventional models only | Medium | Dataset-level inference limited | Stated | Open |
+| Insufficient novelty | **Medium-High** | Statistical tools are classical; contribution is empirical measurement plus an empirical calibration. Related JCIM 2025 papers on evaluation protocols exist. | Reframed honestly; added calibration factors tested out of sample (95.1% on six new datasets) and a protocol; open code | Cannot be removed by editing |
+| Ecological validity (random-cluster test sets vs fixed scaffold splits) | **Medium-High** | Estimand mismatch; no coverage experiment on a published deterministic split | Negative control; fixed-split diagnostic on 17 datasets (scaffold DEFF 1.00, Butina 0.4 DEFF 1.24); conditional wording | Open: coverage on fixed splits is not measurable without a truth |
+| Post hoc components (jackknife, negative control, error concentration, LODO, calibration) | Low-Medium | Added after seeing results | Labelled; jackknife and calibration tested on six new datasets specified in Amendment 4 before data retrieval (C1-C4 all held) | Replication not blinded, same source |
+| Small dataset count (11 + 6) and conventional models only | Medium | Dataset-level inference limited | 17 datasets in total; stated | Open (no graph models) |
 | Journal-fit and format | Medium | JCIM guidelines unverified; manuscript about 6,300 words plus 7 tables | Generic ACS-style layout, TOC graphic | Author must check |
 | Reproducibility | Low | Seeds, hashes, tests, quick mode | Verified (below) | Live ChEMBL download not bit-reproducible |
 | Statistical error | Low-Medium | Independent re-implementation passes; bias checked | | Percentile bootstrap over 11 datasets approximate |
@@ -45,7 +45,7 @@ If the user accepts items 1-2 and completes 3-4, the manuscript could go forward
 Abstract, Results text, Tables 2-7, Figures 1-7 and the SI all draw from the same files. Checked for: dataset count (11) and molecule total (50,276) in abstract, methods, Table 1; m-grid contributor counts (11, 11, 11, 8, 6, 3); H1-H7 outcomes against numbers; figure numbering against in-text references (Figures 1-7 in order of appearance; S1-S3 in SI); table numbering (1-7). Known inconsistency disclosed: the pre-registration text mentions 50 quick-mode draws, the code uses 40.
 
 ## 6. Reproducibility audit
-* Tests: 60 passed (4 interval tests, 55 leakage tests, 1 independent re-implementation).
+* Tests: 62 passed (4 interval tests, 55 leakage tests, 1 independent re-implementation, 2 calibration tests).
 * `python run_all.py --mode quick --skip-download` ran end to end in about 20 s (this had crashed before round 4 and was fixed).
 * Re-running the analysis stage against the stored per-draw results reproduced `raw_results.csv` byte for byte (md5 equal) and `statistics.json` except the wall-clock timing entry.
 * Adding the post hoc jackknife earlier reproduced all 385 pre-existing per-draw arrays identically.
@@ -56,7 +56,7 @@ Abstract, Results text, Tables 2-7, Figures 1-7 and the SI all draw from the sam
 1. FreeSolv dropped (639 < 800), 11 datasets analysed (Amendment 2).
 2. Headline restricted to f = m/M <= 0.10; m = 40, 80, 160 rest on 8, 6, 3 datasets (Amendment 2).
 3. Jackknife method added post hoc (Amendment 3).
-4. "Removed singletons" experiment (RQ4) was not run; training fractions 0.3 and 0.7 ran at m = 20 only and after the main analysis; the singleton-pool negative control and the error-concentration analysis are new post hoc additions.
+4. (before Amendment 4) "Removed singletons" experiment (RQ4) was not run; training fractions 0.3 and 0.7 ran at m = 20 only and after the main analysis; the singleton-pool negative control and the error-concentration analysis are new post hoc additions.
 5. Quick mode: 40 draws instead of the 50 written in the pre-registration text.
 
 ## 8. Journal selection (summary)
@@ -64,3 +64,9 @@ Selected: Journal of Chemical Information and Modeling (ACS). Scope fit is the b
 
 ## 9. Deliverable manifest
 `journal_selection/`, `manuscript/` (DOCX, PDF, cover letter DOCX), `code/` (src, experiments, tests, scripts, run_all.py, requirements.txt, environment.yml, README.md; large per-draw arrays stay under `code/results/coverage` and are git-ignored), `results/` (raw_results.csv, metrics.json, statistics.json, summary CSVs, experiment_logs/), `figures/` (PNG and PDF, TOC graphic), `tables/`, `supplementary/` (pre-registration with hash, data audit, provenance, reference ledger and lookup scripts), `REVIEW/` (ten reviews, this audit).
+
+## 10. Revision round 11 additions (see `review_11_revision.md`)
+* Amendment 4 (hash recorded in `PREREGISTRATION.sha256`) was appended before six confirmatory ChEMBL targets were downloaded; all four predictions held (molecule bootstrap 73.0%, cluster-robust t 86.2%, jackknife 90.2%).
+* Width factors k(m) fixed from the original datasets gave 95.1% (cluster-robust t) and 95.4% (jackknife) coverage at m = 20 on the confirmatory datasets (lowest dataset 93.0% and 93.7%), at about 2.1 times the molecule-bootstrap width; leave-one-dataset-out on the original datasets 94.3% and 94.1% (lowest datasets 86.5% and 84.5%).
+* Deterministic scaffold splits contain no scaffold-level clustering (DEFF 1.00 in 17 of 17 datasets) but similarity clusters give a median DEFF of 1.24 (Butina 0.4) and 1.44 (Butina 0.6).
+* The determination in section 1 is unchanged: the blocking items concern the user's 72-day cap, unverified journal metrics and human-supplied details, none of which new experiments can resolve. Rejection risk was reduced on scientific grounds, not removed.

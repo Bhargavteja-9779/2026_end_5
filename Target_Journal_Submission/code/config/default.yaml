@@ -9,6 +9,7 @@ moleculenet:
   freesolv:     {url: "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/SAMPL.csv", smiles: smiles, label: expt}
   bace:         {url: "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/bace.csv", smiles: mol, label: pIC50}
 chembl_targets: [CHEMBL203, CHEMBL217, CHEMBL240, CHEMBL301, CHEMBL2971, CHEMBL206, CHEMBL220, CHEMBL279]
+chembl_targets_confirm: [CHEMBL1824, CHEMBL4005, CHEMBL325, CHEMBL251, CHEMBL230, CHEMBL244]   # Amendment 4 (confirmatory set; run via scripts/run_confirmatory.py)
 models: [ridge, rf, lgbm, mlp, knn]
 model_params:                      # fixed a priori; NOT tuned on any pool (pre-registration)
   ridge: {alpha: 10.0}

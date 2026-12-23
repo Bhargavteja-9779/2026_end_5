@@ -50,4 +50,10 @@ Seeds derive from `master_seed` and hashed keys (`src/common.rng_for`); training
 ## Known limitations of the package
 * `--mode quick` uses 40 draws (the pre-registration text mentions 50); it is a smoke test.
 * The experiment that removes singleton clusters (pre-registered) was not implemented.
+
+## Revision additions (pre-registration Amendment 4)
+* `python -m scripts.run_confirmatory` (about 35 min on 4 cores): downloads six further ChEMBL targets (`chembl_targets_confirm` in the config), cleans, trains and runs the coverage grid into `data/processed_confirm/` and `results_confirm/`.
+* `python -m src.statistics.calibration` (k(m) factors, leave-one-dataset-out) then `python -m scripts.analyze_confirmatory` (C1-C4 and calibrated coverage on the confirmatory datasets).
+* `python -m scripts.fixed_split_diagnostic` (run once with `CAE_PROC=processed_confirm CAE_DIAG_OUT=results_confirm/fixed_split_diagnostic_confirm.csv` for the new set): design effect on deterministic scaffold splits.
+* `python -m scripts.make_revision_artifacts` writes Tables 7-9 and Figure 8; `python -m scripts.build_manuscript` then rebuilds the DOCX.
 * The ChEMBL release version is not recorded.

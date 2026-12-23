@@ -1,0 +1,56 @@
+{
+ "chembl_CHEMBL1824": {
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "Receptor tyrosine-protein kinase erbB-2",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 3375,
+  "sha256": "2a2e4ff9dbfcf1e95fc790ba562f592fd2a6a5e9320df601b46b4be4fba7a7c2",
+  "retrieved": "2026-12-23T08:46:10.959463+00:00"
+ },
+ "chembl_CHEMBL4005": {
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 7912,
+  "sha256": "e2f41277f5cd771bbb1fe20710f66e052c35a7e40e1a04f27201ab8a006106c3",
+  "retrieved": "2026-12-23T08:46:49.204340+00:00"
+ },
+ "chembl_CHEMBL325": {
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "Histone deacetylase 1",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 10355,
+  "sha256": "690aa9ebcd41f07ede8e54b24dcaf4ae94d3a09b591b4c465bec04b68f56dde2",
+  "retrieved": "2026-12-23T08:47:22.355869+00:00"
+ },
+ "chembl_CHEMBL251": {
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "Adenosine receptor A2a",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 1747,
+  "sha256": "29e87d7aec6adf936f5519690999b911346b623805c087423fa4acf544b7ae75",
+  "retrieved": "2026-12-23T08:47:22.361312+00:00"
+ },
+ "chembl_CHEMBL230": {
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "Prostaglandin G/H synthase 2",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 6116,
+  "sha256": "1fec3e9c3160f6332dd935035557df2b6ac9c7b6286e37442673d7c3740788ec",
+  "retrieved": "2026-12-23T08:47:22.374144+00:00"
+ },
+ "chembl_CHEMBL244": {
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "Coagulation factor X",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 3300,
+  "sha256": "e49a7dd66f8f017ee10476ada3f5525925857b2ae2fddf4effb7c9da746d8f74",
+  "retrieved": "2026-12-23T08:47:22.381985+00:00"
+ }
+}

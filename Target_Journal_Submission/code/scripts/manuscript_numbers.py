@@ -106,6 +106,32 @@ def compute():
         if s_:
             for me, v in s_[0].items(): N[f"{tag}_{me}"] = p1(v)
             N[f"{tag}_pools"] = s_[1]
+    # ---- revision: confirmatory replication (Amendment 4), calibrated intervals, fixed-split diagnostic ----
+    CF = os.path.join(ROOT, "results_confirm"); cj = json.load(open(os.path.join(CF, "confirmatory.json"))); cfm = pd.read_csv(os.path.join(CF, "coverage_by_m_method_confirm.csv"))
+    N["cf_n"] = cj["n_datasets"]; N["cf_names"] = ", ".join(short(d) for d in cj["datasets"])
+    auc = [r for r in json.load(open(os.path.join(CF if False else os.path.join(ROOT, "data", "processed_confirm"), "DATA_AUDIT.json"))) if "n_final" in r]
+    N["cf_mols"] = f"{sum(r['n_final'] for r in auc):,}"; N["cf_mols_min"] = min(r["n_final"] for r in auc); N["cf_mols_max"] = max(r["n_final"] for r in auc)
+    for me in ("mol_boot", "mol_t", "clu_boot", "clu_cr_t", "clu_jack_t"):
+        N[f"cf_cov_{me}"] = p1(cj["coverage_m20"][me]); r_ = cfm[(cfm.method == me) & (cfm.m == 20)].iloc[0]; N[f"cf_lo_{me}"] = p1(r_.ci_lo); N[f"cf_hi_{me}"] = p1(r_.ci_hi)
+        v = [d[me] for d in cj["per_dataset_m20"].values()]; N[f"cf_min_{me}"] = p1(min(v)); N[f"cf_max_{me}"] = p1(max(v))
+    g_ = cj["gain_cr_t_minus_mol_boot_pp"]; N["cf_gain"], N["cf_gain_lo"], N["cf_gain_hi"] = (f"{x:.1f}" for x in g_)
+    g_ = cj["gain_jack_minus_cr_t_pp"]; N["cf_jgain"], N["cf_jgain_lo"], N["cf_jgain_hi"] = (f"{x:.1f}" for x in g_)
+    for c_ in ("C1_mol_boot_lt_90", "C2_cluster_lt_93", "C3_jack_ge_cr_plus_2pp_and_lt_93", "C4_cr_t_minus_mol_boot_ge_5pp"): N["cf_" + c_[:2]] = "held" if cj[c_] else "did not hold"
+    N["cf_icc"] = f"{cj['median_icc']:.2f}"; N["cf_deff"] = f"{cj['median_deff']:.2f}"
+    dfc = pd.DataFrame(cj["icc_deff_by_dataset"]).T; N["cf_deff_min"] = f"{dfc.deff_med.min():.2f}"; N["cf_deff_max"] = f"{dfc.deff_med.max():.2f}"
+    kt = pd.read_csv(os.path.join(R, "calibration_lodo.csv")); ap = pd.read_csv(os.path.join(CF, "calibration_applied_confirm.csv"))
+    for _, r_ in kt.iterrows():
+        t_ = "cr" if r_.method == "clu_cr_t" else "jk"; N[f"k_{t_}_{int(r_.m)}"] = f"{r_.k_median:.2f}"; N[f"kmin_{t_}_{int(r_.m)}"] = f"{r_.k_min:.2f}"; N[f"kmax_{t_}_{int(r_.m)}"] = f"{r_.k_max:.2f}"
+        N[f"lodo_{t_}_{int(r_.m)}"] = p1(r_.cov_lodo_mean); N[f"lodomin_{t_}_{int(r_.m)}"] = p1(r_.cov_lodo_min); N[f"lodo90_{t_}_{int(r_.m)}"] = f"{100 * r_.frac_datasets_ge90:.0f}"
+    for _, r_ in ap.iterrows():
+        t_ = "cr" if r_.method == "clu_cr_t" else "jk"; N[f"cal_{t_}_{int(r_.m)}"] = p1(r_.cov_calibrated); N[f"calmin_{t_}_{int(r_.m)}"] = p1(r_.cov_calibrated_min); N[f"calun_{t_}_{int(r_.m)}"] = p1(r_.cov_uncalibrated)
+    N["cal_wratio_cr"] = f"{float(N['wratio_clu_cr_t']) * float(N['k_cr_20']):.2f}"; N["cal_wratio_jk"] = f"{float(N['wratio_clu_jack_t']) * float(N['k_jk_20']):.2f}"
+    fs = pd.concat([pd.read_csv(os.path.join(R, "fixed_split_diagnostic.csv")), pd.read_csv(os.path.join(CF, "fixed_split_diagnostic_confirm.csv"))])
+    gf = fs.groupby(["clusters", "dataset"])[["n_test", "icc", "deff_cr", "n_eff"]].median().reset_index(); N["fs_n"] = int(gf.dataset.nunique())
+    for c_, t_ in (("scaffold", "sc"), ("butina_d04", "b4"), ("butina_d06", "b6")):
+        x = gf[gf.clusters == c_]; N[f"fs_{t_}_deff"] = f"{x.deff_cr.median():.2f}"; N[f"fs_{t_}_deff_min"] = f"{x.deff_cr.min():.2f}"; N[f"fs_{t_}_deff_max"] = f"{x.deff_cr.max():.2f}"; N[f"fs_{t_}_icc"] = f"{x.icc.median():.2f}"
+        N[f"fs_{t_}_gt12"] = f"{(x.deff_cr > 1.2).sum()}"; N[f"fs_{t_}_neff"] = f"{(x.n_eff / x.n_test).median():.2f}"
+    N["fs_ntest_min"] = int(gf.n_test.min()); N["fs_ntest_max"] = int(gf.n_test.max()); N["fs_ntest_med"] = f"{gf.n_test.median():.0f}"
     return N
 if __name__ == "__main__":
     import sys; sys.path.insert(0, ROOT); N = compute(); print(len(N), "numbers"); print({k: N[k] for k in list(N)[:6]})

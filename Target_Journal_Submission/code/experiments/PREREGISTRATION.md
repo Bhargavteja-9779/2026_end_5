@@ -88,3 +88,18 @@ Diagnostic (results/se_diagnostics.csv, computed from stored per-draw output): m
 Post-hoc hypothesis H7: residual under-coverage of cluster-aware intervals is mainly small-sample downward bias of the CR1 sandwich variance (few, heterogeneous clusters), not non-normality; a leave-one-cluster-out jackknife variance (CR3-type) with t(m-1) should reduce it.
 Action: add method `clu_jack_t` (deterministic, consumes no random numbers, so all other methods' draws and results must reproduce exactly - checked against the v1 file). Rerun the full grid. The original methods and results remain reported; `clu_jack_t` is reported as exploratory.
 A studentised cluster bootstrap was considered and NOT run (it consumes random numbers and would change the draws; diagnostics indicate bias in SE, not skewness, as the main cause).
+
+---
+## Amendment 4 (2026-12-23; written AFTER the main study, the manuscript draft and the ten internal review rounds, and BEFORE any confirmatory data were downloaded) - confirmatory replication
+Reason: the main study contains post hoc components (jackknife, negative control, error concentration) and eleven datasets. We therefore define a **confirmatory set** that is analysed with the unchanged pipeline.
+Honesty note: this is not blinded; the main results are known. What is fixed here is the dataset list, the analysis and the decision thresholds, all before any confirmatory data are retrieved.
+* **Confirmatory targets (fixed now, from commonly studied well-populated ChEMBL targets, chosen without looking at any data for them):** CHEMBL1824 (HER2), CHEMBL4005 (PI3K-alpha), CHEMBL325 (HDAC1), CHEMBL251 (adenosine A2a receptor), CHEMBL230 (COX-2), CHEMBL244 (factor Xa). Same record filters as the main study (human single protein, IC50, relation '=', nM, pChEMBL). Names are verified against the API pref_name at download and reported. A target with fewer than 800 molecules after cleaning is dropped and reported, not replaced.
+* **Pipeline:** identical code, config, models, seeds 0-4, R = 1000, m grid, f <= 0.10 rule, 8000-molecule cap, results in a separate results directory so that the main results are not altered.
+* **Confirmatory hypotheses (dataset-level means over the confirmatory datasets, MAE, m = 20, f <= 0.10):**
+  * C1: molecule-bootstrap coverage < 90%.
+  * C2: cluster bootstrap and cluster-robust t coverage < 93% (i.e. the shortfall persists).
+  * C3: jackknife coverage exceeds cluster-robust t by >= 2 percentage points (and is still < 93%).
+  * C4: cluster-robust t minus molecule bootstrap >= 5 percentage points.
+  Outcomes will be reported whether or not they hold.
+* **Calibrated intervals (post hoc idea, but evaluated out of sample):** for symmetric intervals (clu_cr_t, clu_jack_t) the half-width is multiplied by k(m), where k(m) is the median over the ORIGINAL 11 datasets of the dataset-level 95th percentile of |error| / half-width, computed over all draws of all models and seeds at that m. k(m) is fixed from the original datasets only and is then applied unchanged to the confirmatory datasets; no refitting. A leave-one-dataset-out version is reported for the original datasets.
+* **Fixed-split diagnostic (descriptive):** design effect of absolute errors on DeepChem-style deterministic scaffold-split test sets (80/10/10, scaffold groups sorted by size, largest to train) using scaffold and Butina clusters.

@@ -8,3 +8,7 @@ code/data/processed/*.npz
 __pycache__/
 *.pyc
 code/results/coverage_v1/
+code/results_confirm/coverage/
+code/results_confirm/predictions/
+code/data/processed_confirm/*.npz
+code/data/raw/chembl_CHEMBL1824.json

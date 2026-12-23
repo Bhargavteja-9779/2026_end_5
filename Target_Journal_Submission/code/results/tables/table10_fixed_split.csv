@@ -1,0 +1,4 @@
+Clusters,Test molecules (median),Clusters (median),Singleton fraction,ICC (median),DEFF (median),DEFF range over datasets,n_eff / n (median)
+Bemis&ndash;Murcko scaffold,411,411,1.00,0.00,1.00,1.00&ndash;1.00,1.00
+"Butina, distance 0.4",411,325,0.77,0.41,1.24,1.03&ndash;2.02,0.81
+"Butina, distance 0.6",411,178,0.61,0.25,1.44,1.06&ndash;3.30,0.69
