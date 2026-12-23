@@ -1,0 +1,57 @@
+J Med Internet Res {'n': 297, 'median': 147, 'q1': 92, 'q3': 207, 'frac_le_72': 0.175, 'min': 0, 'max': 515}
+JMIR Med Inform {'n': 299, 'median': 189, 'q1': 139, 'q3': 245, 'frac_le_72': 0.08, 'min': 0, 'max': 523}
+IEEE J Biomed Health Inform {'n': 0, 'note': 'insufficient date-stamped records'}
+Comput Struct Biotechnol J {'n': 300, 'median': 91.0, 'q1': 64, 'q3': 123, 'frac_le_72': 0.33, 'min': 26, 'max': 351}
+Sci Data {'n': 300, 'median': 175.5, 'q1': 130, 'q3': 234, 'frac_le_72': 0.04, 'min': 10, 'max': 496}
+Genomics Proteomics Bioinformatics {'n': 299, 'median': 374, 'q1': 221, 'q3': 484, 'frac_le_72': 0.084, 'min': 0, 'max': 921}
+{
+ "J Med Internet Res": {
+  "n": 297,
+  "median": 147,
+  "q1": 92,
+  "q3": 207,
+  "frac_le_72": 0.175,
+  "min": 0,
+  "max": 515
+ },
+ "JMIR Med Inform": {
+  "n": 299,
+  "median": 189,
+  "q1": 139,
+  "q3": 245,
+  "frac_le_72": 0.08,
+  "min": 0,
+  "max": 523
+ },
+ "IEEE J Biomed Health Inform": {
+  "n": 0,
+  "note": "insufficient date-stamped records"
+ },
+ "Comput Struct Biotechnol J": {
+  "n": 300,
+  "median": 91.0,
+  "q1": 64,
+  "q3": 123,
+  "frac_le_72": 0.33,
+  "min": 26,
+  "max": 351
+ },
+ "Sci Data": {
+  "n": 300,
+  "median": 175.5,
+  "q1": 130,
+  "q3": 234,
+  "frac_le_72": 0.04,
+  "min": 10,
+  "max": 496
+ },
+ "Genomics Proteomics Bioinformatics": {
+  "n": 299,
+  "median": 374,
+  "q1": 221,
+  "q3": 484,
+  "frac_le_72": 0.084,
+  "min": 0,
+  "max": 921
+ }
+}

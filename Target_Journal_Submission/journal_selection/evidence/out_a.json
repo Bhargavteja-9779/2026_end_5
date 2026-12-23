@@ -1,0 +1,142 @@
+{
+ "Pattern Recognition": {
+  "error": "journal not found"
+ },
+ "Knowledge-Based Systems": {
+  "matched": "Knowledge-Based Systems",
+  "issn": [
+   "0950-7051"
+  ],
+  "publisher": "Elsevier",
+  "records": 1972,
+  "n": 0
+ },
+ "Information Fusion": {
+  "matched": "Information Fusion",
+  "issn": [
+   "1566-2535"
+  ],
+  "publisher": "Elsevier",
+  "records": 1820,
+  "n": 0
+ },
+ "Neural Networks": {
+  "matched": "Neural Networks",
+  "issn": [
+   "0893-6080"
+  ],
+  "publisher": "Elsevier",
+  "records": 2000,
+  "n": 0
+ },
+ "Neurocomputing": {
+  "matched": "Neurocomputing",
+  "issn": [
+   "0925-2312"
+  ],
+  "publisher": "Elsevier",
+  "records": 2000,
+  "n": 0
+ },
+ "Expert Systems with Applications": {
+  "matched": "Expert Systems with Applications",
+  "issn": [
+   "0957-4174",
+   "1873-6793"
+  ],
+  "publisher": "Elsevier",
+  "records": 2000,
+  "n": 0
+ },
+ "Journal of Biomedical Informatics": {
+  "matched": "Journal of Biomedical Informatics",
+  "issn": [
+   "1532-0464",
+   "1532-0480"
+  ],
+  "publisher": "Elsevier",
+  "records": 431,
+  "n": 0
+ },
+ "Computer Methods and Programs in Biomedicine": {
+  "matched": "Computer Methods and Programs in Biomedicine",
+  "issn": [
+   "0169-2607"
+  ],
+  "publisher": "Elsevier",
+  "records": 1075,
+  "n": 0
+ },
+ "Artificial Intelligence in Medicine": {
+  "matched": "Artificial Intelligence in Medicine",
+  "issn": [
+   "0933-3657"
+  ],
+  "publisher": "Elsevier",
+  "records": 406,
+  "n": 0
+ },
+ "Applied Soft Computing": {
+  "matched": "Applied Soft Computing",
+  "issn": [
+   "1568-4946"
+  ],
+  "publisher": "Elsevier",
+  "records": 2000,
+  "n": 0
+ },
+ "Engineering Applications of Artificial Intelligence": {
+  "matched": "Engineering Applications of Artificial Intelligence",
+  "issn": [
+   "0952-1976"
+  ],
+  "publisher": "Elsevier",
+  "records": 2000,
+  "n": 0
+ },
+ "Information Sciences": {
+  "matched": "Information Sciences",
+  "issn": [
+   "0020-0255"
+  ],
+  "publisher": "Elsevier",
+  "records": 2000,
+  "n": 0
+ },
+ "Pattern Recognition Letters": {
+  "matched": "Pattern Recognition Letters",
+  "issn": [
+   "0167-8655"
+  ],
+  "publisher": "Elsevier",
+  "records": 769,
+  "n": 0
+ },
+ "Computers in Biology and Medicine": {
+  "matched": "Computers in Biology and Medicine",
+  "issn": [
+   "0010-4825"
+  ],
+  "publisher": "Elsevier",
+  "records": 0,
+  "n": 0
+ },
+ "Biomedical Signal Processing and Control": {
+  "matched": "Biomedical Signal Processing and Control",
+  "issn": [
+   "1746-8094"
+  ],
+  "publisher": "Elsevier",
+  "records": 2000,
+  "n": 0
+ },
+ "Medical Image Analysis": {
+  "matched": "Medical Image Analysis",
+  "issn": [
+   "1361-8415"
+  ],
+  "publisher": "Elsevier",
+  "records": 913,
+  "n": 0
+ }
+}

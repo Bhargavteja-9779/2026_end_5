@@ -1,0 +1,111 @@
+"""Every number quoted in the manuscript is computed here from machine-generated result files (results/*.csv|json). No hand-typed results."""
+import os, json, numpy as np, pandas as pd
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+R = os.path.join(ROOT, "results")
+def p1(x): return f"{100*x:.1f}"
+def short(d): return {"esol": "ESOL", "lipophilicity": "Lipophilicity", "freesolv": "FreeSolv", "bace": "BACE"}.get(d, d.replace("chembl_CHEMBL", "CHEMBL"))
+METH = ["mol_boot", "mol_t", "clu_boot", "clu_cr_t", "clu_cr_z", "deff_icc", "clu_cr_fpc", "clu_jack_t"]
+
+def sens(dirname):
+    from src.statistics.analysis import load_long
+    p = os.path.join(ROOT, dirname, "coverage")
+    if not os.path.isdir(p) or not os.listdir(p): return None
+    df = load_long(cov=p); h = df[(df.tag == "main") & (df.kind == "mae") & (df.m == 20) & (df.f <= 0.10)]
+    return {me: float(h[h.method == me].groupby("dataset").coverage.mean().mean()) for me in METH}, int(h.groupby(["dataset", "seed"]).ngroups), int(h.dataset.nunique())
+
+def compute():
+    N = {}; S = json.load(open(os.path.join(R, "statistics.json")))
+    cm = pd.read_csv(os.path.join(R, "coverage_by_m_method.csv"))
+    for _, r in cm.iterrows():
+        k = f"{r.method}_{int(r.m)}"; N[f"cov_{k}"] = p1(r.coverage); N[f"lo_{k}"] = p1(r.ci_lo); N[f"hi_{k}"] = p1(r.ci_hi); N[f"nds_{k}"] = int(r.n_datasets); N[f"wid_{k}"] = f"{r.width:.3f}"
+    cd = pd.read_csv(os.path.join(R, "coverage_by_dataset_m20.csv"))
+    for me in METH:
+        g = cd[cd.method == me].set_index("dataset").coverage
+        if len(g): N[f"dsmin_{me}"] = p1(g.min()); N[f"dsmin_{me}_name"] = short(g.idxmin()); N[f"dsmax_{me}"] = p1(g.max()); N[f"dsmax_{me}_name"] = short(g.idxmax()); N[f"dsmean_{me}"] = p1(g.mean())
+    ab = cd.pivot(index="dataset", columns="method", values="width")
+    for me in METH:
+        if me in ab: N[f"wratio_{me}"] = f"{(ab[me] / ab['mol_boot']).median():.2f}"
+    ic = pd.read_csv(os.path.join(R, "icc_deff_by_dataset_model.csv")); g = ic.groupby("dataset")[["icc", "deff"]].median()
+    N["icc_med"] = f"{ic.icc.median():.2f}"; N["icc_min"] = f"{g.icc.min():.2f}"; N["icc_max"] = f"{g.icc.max():.2f}"; N["deff_min"] = f"{g.deff.min():.2f}"; N["deff_max"] = f"{g.deff.max():.2f}"
+    N["deff_min_name"] = short(g.deff.idxmin()); N["deff_max_name"] = short(g.deff.idxmax()); N["deff_med"] = f"{ic.deff.median():.2f}"
+    sec = pd.read_csv(os.path.join(R, "coverage_by_metric_m20.csv"), index_col=0)
+    for kind in sec.index:
+        for me in sec.columns: N[f"sec_{kind}_{me}"] = p1(sec.loc[kind, me])
+    sp = pd.read_csv(os.path.join(R, "coverage_spearman_m20.csv"), index_col=0)
+    N["sp_mol"] = p1(sp.mol_boot.mean()); N["sp_clu"] = p1(sp.clu_boot.mean()); N["sp_wr"] = f"{sp.w_ratio.median():.2f}"; N["sp_mol_min"] = p1(sp.mol_boot.min()); N["sp_clu_min"] = p1(sp.clu_boot.min()); N["sp_ndata"] = len(sp)
+    for k, v in S.items():
+        if k.startswith("mcnemar_"): N[f"mcn_{k[8:]}_cells"] = v["n_cells"]; N[f"mcn_{k[8:]}_sig"] = v["n_sig_holm"]; N[f"mcn_{k[8:]}_aonly"] = v["n_a_only_gt_b_only"]
+        if k.startswith("dataset_level_"):
+            kk = k[len("dataset_level_"):-len("_coverage_pp")]; N[f"dl_{kk}_pp"] = f"{v['mean_pp']:.1f}"; N[f"dl_{kk}_lo"] = f"{v['ci'][0]:.1f}"; N[f"dl_{kk}_hi"] = f"{v['ci'][1]:.1f}"; N[f"dl_{kk}_p"] = f"{v['wilcoxon_p']:.4f}"; N[f"dl_{kk}_n"] = v["n_datasets"]
+    dg = pd.read_csv(os.path.join(R, "se_diagnostics.csv"))
+    for m in (20, 80):
+        g = dg[dg.m == m]
+        for c in ["se_mean_over_sd_mol_t", "se_mean_over_sd_clu_cr_z", "se_mean_over_sd_deff_icc", "tail_mol_t", "tail_clu_cr_z", "se_cv_clu_cr_z", "skew", "excess_kurt"]: N[f"diag_{c}_{m}"] = f"{g[c].median():.2f}"
+    ef = pd.read_csv(os.path.join(R, "efficiency.csv")).set_index("method")
+    for me in ef.index: N[f"ms_{me}"] = f"{ef.loc[me, 'median_ms']:.2f}"
+    vd = pd.read_csv(os.path.join(R, "variance_decomposition.csv")); N["vd_med"] = f"{vd.ratio_test_over_between.median():.0f}"; N["vd_min"] = f"{vd.ratio_test_over_between.min():.0f}"; N["vd_max"] = f"{vd.ratio_test_over_between.max():.0f}"
+    for f_, v in S["exp5_lodo"]["feature_results"].items():
+        N[f"lodo_{f_}_rmse"] = f"{v['lodo_rmse_log']:.3f}"; N[f"lodo_{f_}_base"] = f"{v['baseline_rmse_log']:.3f}"; N[f"lodo_{f_}_rho"] = f"{v['spearman']:.2f}"; N[f"lodo_{f_}_p"] = f"{v['perm_p']:.3f}"
+    for me, d in S["exp8_error_analysis"].items():
+        for mk, v in d.items():
+            N[f"e8_{me}_{mk}_rho_max"] = f"{v['spearman_cov_vs_maxshare']:.2f}"; N[f"e8_{me}_{mk}_lt90"] = f"{100*v['frac_cells_below_0p90']:.0f}"; N[f"e8_{me}_{mk}_lt80"] = f"{100*v['frac_cells_below_0p80']:.0f}"; N[f"e8_{me}_{mk}_ge93"] = f"{100*v['frac_cells_ge_0p93']:.0f}"; N[f"e8_{me}_{mk}_n"] = v["n_cells"]
+    for me, v in S["exp8b_error_concentration_posthoc"].items(): N[f"e8b_{me}_rho"] = f"{v['spearman_cov_vs_top5_share']:.2f}"; N[f"e8b_{me}_within"] = f"{v['spearman_within_dataset']:.2f}"; N[f"e8b_{me}_top5_vs_M"] = f"{v['spearman_top5_vs_n_clusters']:.2f}"
+    raw = pd.read_csv(os.path.join(R, "raw_results.csv")); N["n_rows"] = f"{len(raw):,}"
+    h = raw[(raw.tag == "main") & (raw.kind == "mae") & (raw.f <= 0.10)]
+    N["n_cells_m20"] = int(h[(h.m == 20) & (h.method == "mol_boot")].shape[0]); N["n_pools"] = int(raw.groupby(["dataset", "seed"]).ngroups)
+    # per-model spread at m=20
+    pm = h[(h.m == 20)].groupby(["method", "series"]).coverage.mean().unstack()
+    for me in ("mol_boot", "clu_cr_t", "clu_jack_t"): N[f"model_min_{me}"] = p1(pm.loc[me].min()); N[f"model_max_{me}"] = p1(pm.loc[me].max())
+    t3 = pd.read_csv(os.path.join(R, 'tables', 'table3_per_dataset_m20.csv')); N['nS_min'] = f"{t3['Median n test'].min():.0f}"; N['nS_max'] = f"{t3['Median n test'].max():.0f}"
+    for _, r in t3.iterrows():
+        d = r["Dataset"]; N[f"d_{d}_mb"] = f"{r['Molecule bootstrap']:.1f}"; N[f"d_{d}_cb"] = f"{r['Cluster bootstrap']:.1f}"; N[f"d_{d}_cr"] = f"{r['Cluster-robust t']:.1f}"
+    N["jackgain"] = f"{float(N['cov_clu_jack_t_20']) - float(N['cov_clu_cr_t_20']):.1f}"; N["jack_vs_mol"] = f"{float(N['cov_clu_jack_t_20']) - float(N['cov_mol_boot_20']):.1f}"
+    N["neff_frac"] = f"{1 / float(N['deff_med']):.2f}"
+    # H1 decision rule (pre-registered): upper bound of a binomial 95% interval below 0.95 in >= half of high-ICC cells
+    c = h[(h.m == 20) & (h.method == "mol_boot")].copy(); c["ub"] = c.coverage + 1.96 * np.sqrt(c.coverage * (1 - c.coverage) / c.R)
+    hi = c[c.icc_med >= c.icc_med.median()]; N["h1_all"] = f"{100 * (c.ub < 0.95).mean():.0f}"; N["h1_high"] = f"{100 * (hi.ub < 0.95).mean():.0f}"; N["h1_high_n"] = len(hi); N["h1_lt93"] = f"{100 * (c.coverage < 0.93).mean():.0f}"
+    lowc = h[(h.m == 20) & (h.method == "clu_cr_t") & (h.coverage < 0.80)].groupby("dataset").size().sort_values(ascending=False)
+    N["lowcells_text"] = ", ".join(f"{short(k)} ({v})" for k, v in lowc.items()); N["lowcells_n"] = int(lowc.sum())
+    sgl = raw[(raw.tag == "singleton") & (raw.kind == "mae") & (raw.f <= 0.10)]
+    N["sg_n_ds"] = int(sgl.dataset.nunique()); N["sg_m"] = int(sgl.m.iloc[0]); N["sg_ds_names"] = ", ".join(short(d) for d in sorted(sgl.dataset.unique()))
+    for ca, g in sgl.groupby("ca"):
+        for me in METH: N[f"sg_{ca}_{me}"] = p1(g[g.method == me].groupby("dataset").coverage.mean().mean())
+        N[f"sg_{ca}_deff"] = f"{g.deff_med.median():.2f}"; N[f"sg_{ca}_icc"] = f"{g.icc_med.median():.2f}"; N[f"sg_{ca}_mA"] = f"{g.mA_med.median():.0f}"; N[f"sg_{ca}_nS"] = f"{g.nS_med.median():.0f}"
+    import glob
+    pr = []; icc_k = {"mae": [], "dmae": []}
+    for f in sorted(glob.glob(os.path.join(R, "predictions", "*_s[0-9].npz"))):
+        z = np.load(f); mod = [str(m) for m in z["models"]]; e = np.abs(z["preds"] - z["y"])
+        for a, b in (("rf", "lgbm"), ("rf", "ridge"), ("knn", "rf"), ("lgbm", "mlp")): pr.append(np.corrcoef(e[mod.index(a)], e[mod.index(b)])[0, 1])
+    for f in glob.glob(os.path.join(R, "coverage", "*_main_scaffold_scaffold_m20_n0_B500.npz")):
+        z = np.load(f, allow_pickle=True)
+        for k, n in enumerate(str(x) for x in z["names"]):
+            if n.split(":")[0] in icc_k: icc_k[n.split(":")[0]].append(float(np.median(z["icc"][:, k])))
+    N["pair_corr_med"] = f"{np.median(pr):.2f}"; N["icc_dmae"] = f"{np.median(icc_k['dmae']):.2f}"; N["icc_mae_cells"] = f"{np.median(icc_k['mae']):.2f}"
+    bb = h[(h.m == 20) & (h.method == "mol_boot")].copy(); bb["rb"] = bb.bias / np.sqrt(np.maximum(bb.rmse_err ** 2 - bb.bias ** 2, 1e-12))
+    N["bias_abs_med"] = f"{bb.rb.abs().median():.2f}"; N["bias_gt25"] = f"{100 * (bb.rb.abs() > 0.25).mean():.0f}"
+    # fixed-dataset coverage-vs-m (datasets that reach m=160 / m=80)
+    for tag, mmax in (("fx3", 160), ("fx6", 80)):
+        dsx = sorted(h[h.m == mmax].dataset.unique()); N[f"{tag}_n"] = len(dsx); N[f"{tag}_names"] = ", ".join(short(d) for d in dsx)
+        g = h[h.dataset.isin(dsx)].groupby(["method", "m", "dataset"]).coverage.mean().groupby(["method", "m"]).mean()
+        for (me, mm), v in g.items(): N[f"{tag}_{me}_{mm}"] = p1(v)
+    # B sensitivity (seed 0 only)
+    b = raw[(raw.kind == "mae") & (raw.m == 20) & (raw.cs == "scaffold") & (raw.ca == "scaffold") & (raw.noise == 0) & (raw.seed == 0) & (raw.f <= 0.10)]
+    for B in (200, 500, 2000):
+        g = b[b.B == B]
+        for me in ("mol_boot", "clu_boot"): N[f"B{B}_{me}"] = p1(g[g.method == me].groupby("dataset").coverage.mean().mean())
+    # misspecification / noise
+    ms = raw[(raw.kind == "mae") & (raw.m == 20) & (raw.f <= 0.10) & (raw.tag.isin(["misspec", "noise"]))]
+    for (tag, cs, ca), g in ms.groupby(["tag", "cs", "ca"]):
+        for me in ("mol_boot", "clu_boot", "clu_cr_t", "clu_jack_t"): N[f"rob_{tag}_{cs}_{ca}_{me}"] = p1(g[g.method == me].groupby("dataset").coverage.mean().mean())
+    # data audit
+    au = [r for r in json.load(open(os.path.join(ROOT, "data", "processed", "DATA_AUDIT.json"))) if "n_final" in r]
+    N["n_datasets"] = len(au); N["n_mols_total"] = f"{sum(r['n_final'] for r in au):,}"; N["n_min_mols"] = min(r["n_final"] for r in au); N["n_max_mols"] = max(r["n_final"] for r in au)
+    N["singleton_min"] = f"{100*min(r['scaffold_singleton_frac_of_clusters'] for r in au):.0f}"; N["singleton_max"] = f"{100*max(r['scaffold_singleton_frac_of_clusters'] for r in au):.0f}"
+    for tag, d in (("f30", "results_frac30"), ("f70", "results_frac70")):
+        s_ = sens(d)
+        if s_:
+            for me, v in s_[0].items(): N[f"{tag}_{me}"] = p1(v)
+            N[f"{tag}_pools"] = s_[1]
+    return N
+if __name__ == "__main__":
+    import sys; sys.path.insert(0, ROOT); N = compute(); print(len(N), "numbers"); print({k: N[k] for k in list(N)[:6]})

@@ -1,0 +1,98 @@
+{
+ "esol": {
+  "source": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/delaney-processed.csv",
+  "sha256": "8c06a76f0c6487d29ab0f903e6a7a7139f189ab3c1178f159c8be8964602f189",
+  "bytes": 96699,
+  "retrieved": "2026-12-23T04:44:23.430023+00:00"
+ },
+ "lipophilicity": {
+  "source": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/Lipophilicity.csv",
+  "sha256": "aed41590cb30609d51d8e08ad3ff06495a76e80e211358801f596b10da69bacd",
+  "bytes": 282606,
+  "retrieved": "2026-12-23T04:44:23.780908+00:00"
+ },
+ "freesolv": {
+  "source": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/SAMPL.csv",
+  "sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72",
+  "bytes": 32060,
+  "retrieved": "2026-12-23T04:44:24.034854+00:00"
+ },
+ "bace": {
+  "source": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/bace.csv",
+  "sha256": "f3fb9ce90bada3e2bd6148b0df13f8f8145a357bf87df0dd5b391ede974fc737",
+  "bytes": 3897767,
+  "retrieved": "2026-12-23T04:44:24.582190+00:00"
+ },
+ "chembl_CHEMBL203": {
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "Epidermal growth factor receptor",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 19378,
+  "sha256": "dd8c50966dc192f0d9a9cd55a5f814f387b227ddd9c708e249791395762d9e4f",
+  "retrieved": "2026-12-23T04:47:25.033617+00:00"
+ },
+ "chembl_CHEMBL217": {
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "D(2) dopamine receptor",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 1091,
+  "sha256": "e0f12ca03e577ff3bd39dc6b87ed138df15075944fc12f93b715e787a8a9b5dc",
+  "retrieved": "2026-12-23T04:47:25.038097+00:00"
+ },
+ "chembl_CHEMBL240": {
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "Voltage-gated inwardly rectifying potassium channel KCNH2",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 11709,
+  "sha256": "f6eeff456d6e4686932a8fd7b2a4d603fdfac1b78448b5b611b351b947edbaef",
+  "retrieved": "2026-12-23T04:47:25.057546+00:00"
+ },
+ "chembl_CHEMBL301": {
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "Cyclin-dependent kinase 2",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 2725,
+  "sha256": "9449415cc30c386c286fc661aa20e721fdd5c70b2f0f18f398ceda7707228910",
+  "retrieved": "2026-12-23T04:47:25.062999+00:00"
+ },
+ "chembl_CHEMBL2971": {
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "Tyrosine-protein kinase JAK2",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 14160,
+  "sha256": "aa16020b25369be4b17cf7f1b27216bcd34aecec7e43d2e5f1a798e7951eb3d8",
+  "retrieved": "2026-12-23T04:47:25.082877+00:00"
+ },
+ "chembl_CHEMBL206": {
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "Estrogen receptor",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 5935,
+  "sha256": "67a80b4e18f57a081d78265c5f1be18698565ba36ae615ceb961239f278f31d0",
+  "retrieved": "2026-12-23T04:47:25.093264+00:00"
+ },
+ "chembl_CHEMBL220": {
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "Acetylcholinesterase",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 7275,
+  "sha256": "00d983ccdfcfb41279f8b79534e929393cf6776e2b6c446a9f2b1ca41f913411",
+  "retrieved": "2026-12-23T04:47:25.103260+00:00"
+ },
+ "chembl_CHEMBL279": {
+  "source": "https://www.ebi.ac.uk/chembl/api/data/activity",
+  "pref_name": "Vascular endothelial growth factor receptor 2",
+  "organism": "Homo sapiens",
+  "target_type": "SINGLE PROTEIN",
+  "n_records": 13091,
+  "sha256": "ec6e01e22e24ae812f5d5723a635655b99845e8649c968a62fb5cf210e89e530",
+  "retrieved": "2026-12-23T04:47:25.121989+00:00"
+ }
+}

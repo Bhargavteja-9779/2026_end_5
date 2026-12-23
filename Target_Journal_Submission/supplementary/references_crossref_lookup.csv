@@ -1,0 +1,41 @@
+key,rank,doi,title,authors,year,venue,vol,pages,type
+ash2025,0,10.1021/acs.jcim.5c01609.s001,Practically Significant Method Comparison Protocols for Machine Learning in Small Molecule Drug Discovery,,,,,,component
+ash2025,1,10.26434/chemrxiv-2024-6dbwv,Practically significant method comparison protocols for machine learning in small molecule drug discovery.,Ash; Wognum; Rodríguez-Pérez; Aldeghi,2024,,,,posted-content
+ood2025,0,10.1021/acs.jcim.5c00475.s001,Evaluating Machine Learning Models for Molecular Property Prediction: Performance and Robustness on Out-of-Dis,,,,,,component
+ood2025,1,10.26434/chemrxiv-2025-g1vjf-v2,Evaluating Machine Learning Models for Molecular Property Prediction: Performance and Robustness on Out-of-Dis,Fooladi; Vu; Kirchmair,2025,,,,posted-content
+pernot2020,0,10.1063/5.0006202,Probabilistic performance estimators for computational chemistry methods: Systematic improvement probability a,Pernot; Savin,2020,The Journal of Chemical Physics,152,,journal-article
+pernot2020,1,10.1063/5.0006204,Probabilistic performance estimators for computational chemistry methods: Systematic improvement probability a,Pernot; Savin,2020,The Journal of Chemical Physics,152,,journal-article
+wu2018,0,10.1039/c7sc02664a,MoleculeNet: a benchmark for molecular machine learning,Wu; Ramsundar; Feinberg; Gomes,2018,Chemical Science,9,513-530,journal-article
+wu2018,1,10.1021/acs.jcim.7b00146,Is Multitask Deep Learning Practical for Pharma?,Ramsundar; Liu; Wu; Verras,2017,Journal of Chemical Information and Modeling,57,2068-2076,journal-article
+zdrazil2024,0,10.1093/nar/gkad1004,The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time perio,Zdrazil; Felix; Hunter; Manners,2023,Nucleic Acids Research,52,D1180-D1192,journal-article
+zdrazil2024,1,10.63789/icatces.2025.30,PSA Bioactivity &amp; ChEMBL Data-Driven Drug Discovery using Random Forest,Managuli; Goudar; Managuli,2025,Proceedings of ICATCES 2025,,184-192,proceedings-article
+bemis1996,0,10.1021/jm9602928,The Properties of Known Drugs. 1. Molecular Frameworks,Bemis; Murcko,1996,Journal of Medicinal Chemistry,39,2887-2893,journal-article
+bemis1996,1,10.1021/jm9903996,Properties of Known Drugs. 2. Side Chains,Bemis; Murcko,1999,Journal of Medicinal Chemistry,42,5095-5099,journal-article
+butina1999,0,10.1021/ci9803381,Unsupervised Data Base Clustering Based on Daylight's Fingerprint and Tanimoto Similarity: A Fast and Automate,Butina,1999,Journal of Chemical Information and Computer Scien,39,747-750,journal-article
+butina1999,1,10.1021/acs.jpcb.4c06687.s001,Similarity-Based Machine Learning for Small Data Sets: Predicting Biolubricant Base Oil Viscosities,,,,,,component
+sheridan2013,0,10.1021/ci400084k,Time-Split Cross-Validation as a Method for Estimating the Goodness of Prospective Prediction.,Sheridan,2013,Journal of Chemical Information and Modeling,53,783-790,journal-article
+sheridan2013,1,10.7717/peerj.16538/fig-4,Figure 4: Cross-validation split chart.,,,,,,component
+bell2002,0,10.2307/2986659,Rapid Methods of Estimating Standard Errors of Stratified Multi-Stage Samples: A Preliminary Investigation,Corlett,1963,The Statistician,13,5,journal-article
+bell2002,1,10.1177/25152459251408046/v2/review1,"Review for ""Using heteroskedasticity-consistent standard errors and the bootstrap for linear regression analys",,2025,,,,peer-review
+mackinnon1985,0,10.1016/0304-4076(85)90158-7,Some heteroskedasticity-consistent covariance matrix estimators with improved finite sample properties,MacKinnon; White,1985,Journal of Econometrics,29,305-325,journal-article
+mackinnon1985,1,10.4337/9781035363339.00009,Some Heteroskedasticity-Consistent Covariance Matrix Estimators with Improved Finite Sample Properties,MacKinnon; White,2004,New Perspectives in Econometric Theory,,31-52,book-chapter
+cameron2015,0,10.3368/jhr.50.2.317,A Practitioner’s Guide to Cluster-Robust Inference,Colin Cameron; Miller,2015,Journal of Human Resources,50,317-372,journal-article
+cameron2015,1,10.3386/t0327,Robust Inference with Multi-way Clustering,Cameron; Gelbach; Miller,2006,,,,report
+fieldwelsh2007,0,10.1111/j.1467-9868.2007.00593.x,Bootstrapping Clustered Data,Field; Welsh,2007,Journal of the Royal Statistical Society Series B:,69,369-390,journal-article
+fieldwelsh2007,1,10.1016/j.csda.2012.09.004,Bootstrapping for highly unbalanced clustered data,Samanta; Welsh,2013,Computational Statistics &amp; Data Analysis,59,70-81,journal-article
+dietterich1998,0,10.1162/089976698300017197,Approximate Statistical Tests for Comparing Supervised Classification Learning Algorithms,Dietterich,1998,Neural Computation,10,1895-1923,journal-article
+dietterich1998,1,10.1007/978-3-642-25566-3_1,Multivariate Statistical Tests for Comparing Classification Algorithms,Yıldız; Aslan; Alpaydın,2011,Lecture Notes in Computer Science,,1-15,book-chapter
+demsar2006,0,10.1021/acs.molpharmaceut.8b01297.s001,Multiple Machine Learning Comparisons of HIV Cell-based and Reverse Transcriptase Data Sets,,,,,,component
+demsar2006,1,10.7551/mitpress/8764.003.0008,The Multiple Comparisons Problem,,2011,Statistical Analysis of fMRI Data,,,book-chapter
+holm1979,0,10.2307/2532027,Correction: An Improved Sequentially Rejective Bonferroni Test Procedure,,1987,Biometrics,43,737,journal-article
+holm1979,1,10.2307/2531823,An Improved Sequentially Rejective Bonferroni Test Procedure,Holland; Copenhaver,1987,Biometrics,43,417,journal-article
+mcnemar1947,0,10.1007/bf02295996,Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages,McNemar,1947,Psychometrika,12,153-157,journal-article
+mcnemar1947,1,10.7717/peerj.21708/supp-11,Supplemental Information 11: Trait difference percentages between core collections and original germplasm unde,,,,,,component
+bouthillier2021,0,10.1515/9780691284309-010,7 Replication in machine learning,,2026,The Emerging Science of Machine Learning Benchmark,,109-128,book-chapter
+bouthillier2021,1,10.1515/9780691284309-003,Prologue,,2026,The Emerging Science of Machine Learning Benchmark,,xxvii-xxviii,book-chapter
+ke2017,0,10.1007/s11053-023-10249-6,"A Novel Scheme for Mapping of MVT-Type Pb–Zn Prospectivity: LightGBM, a Highly Efficient Gradient Boosting Dec",Hajihosseinlou; Maghsoudi; Ghezelbash,2023,Natural Resources Research,32,2417-2438,journal-article
+ke2017,1,10.1109/spw63631.2024.00015,NodeGuard: A Highly Efficient Two-Party Computation Framework for Training Large-Scale Gradient Boosting Decis,Dai; Jiang; Li; Mei,2024,2024 IEEE Security and Privacy Workshops (SPW),,95-103,proceedings-article
+kish1965,0,10.1016/b978-0-12-513350-0.50006-5,On the Future of Survey Sampling,KISH,1978,Survey Sampling and Measurement,,13-21,book-chapter
+kish1965,1,10.2307/2528920,Survey Sampling,Rao; Kish,1969,Biometrics,25,603,journal-article
+cochran1977,0,10.2307/2528108,Sampling Techniques,(W.T.F.); Cochran,1965,Biometrics,21,508,journal-article
+cochran1977,1,10.2307/1910391,Sampling Techniques,Hald; Cochran,1955,Econometrica,23,350,journal-article

@@ -1,0 +1,110 @@
+coverage bace s0: 15 groups, 100s
+coverage bace s1: 13 groups, 88s
+coverage bace s2: 13 groups, 80s
+coverage bace s3: 13 groups, 76s
+coverage bace s4: 13 groups, 69s
+coverage chembl_CHEMBL203 s0: 15 groups, 83s
+coverage chembl_CHEMBL203 s1: 13 groups, 79s
+coverage chembl_CHEMBL203 s2: 13 groups, 89s
+coverage chembl_CHEMBL203 s3: 13 groups, 81s
+coverage chembl_CHEMBL203 s4: 13 groups, 68s
+coverage chembl_CHEMBL206 s0: 15 groups, 80s
+coverage chembl_CHEMBL206 s1: 13 groups, 70s
+coverage chembl_CHEMBL206 s2: 13 groups, 76s
+coverage chembl_CHEMBL206 s3: 13 groups, 88s
+coverage chembl_CHEMBL206 s4: 13 groups, 75s
+coverage chembl_CHEMBL217 s0: 14 groups, 59s
+coverage chembl_CHEMBL217 s1: 12 groups, 47s
+coverage chembl_CHEMBL217 s2: 12 groups, 36s
+coverage chembl_CHEMBL217 s3: 12 groups, 36s
+coverage chembl_CHEMBL217 s4: 12 groups, 40s
+coverage chembl_CHEMBL220 s0: 15 groups, 86s
+coverage chembl_CHEMBL220 s1: 13 groups, 74s
+coverage chembl_CHEMBL220 s2: 13 groups, 72s
+coverage chembl_CHEMBL220 s3: 13 groups, 79s
+coverage chembl_CHEMBL220 s4: 13 groups, 61s
+coverage chembl_CHEMBL240 s0: 15 groups, 76s
+coverage chembl_CHEMBL240 s1: 13 groups, 62s
+coverage chembl_CHEMBL240 s2: 13 groups, 59s
+coverage chembl_CHEMBL240 s3: 13 groups, 51s
+coverage chembl_CHEMBL240 s4: 13 groups, 58s
+coverage chembl_CHEMBL279 s0: 15 groups, 84s
+coverage chembl_CHEMBL279 s1: 13 groups, 76s
+coverage chembl_CHEMBL279 s2: 13 groups, 62s
+coverage chembl_CHEMBL279 s3: 13 groups, 75s
+coverage chembl_CHEMBL279 s4: 13 groups, 74s
+coverage chembl_CHEMBL2971 s0: 15 groups, 83s
+coverage chembl_CHEMBL2971 s1: 13 groups, 81s
+coverage chembl_CHEMBL2971 s2: 13 groups, 80s
+coverage chembl_CHEMBL2971 s3: 13 groups, 87s
+coverage chembl_CHEMBL2971 s4: 13 groups, 87s
+coverage chembl_CHEMBL301 s0: 15 groups, 86s
+coverage chembl_CHEMBL301 s1: 13 groups, 63s
+coverage chembl_CHEMBL301 s2: 13 groups, 64s
+coverage chembl_CHEMBL301 s3: 13 groups, 64s
+coverage chembl_CHEMBL301 s4: 13 groups, 64s
+coverage esol s0: 14 groups, 51s
+coverage esol s1: 12 groups, 42s
+coverage esol s2: 12 groups, 37s
+coverage esol s3: 12 groups, 41s
+coverage esol s4: 12 groups, 36s
+coverage lipophilicity s0: 15 groups, 57s
+coverage lipophilicity s1: 13 groups, 56s
+coverage lipophilicity s2: 13 groups, 57s
+coverage lipophilicity s3: 13 groups, 56s
+coverage lipophilicity s4: 13 groups, 59s
+spearman bace s0: 1, 31s
+spearman bace s1: 1, 37s
+spearman bace s2: 1, 33s
+spearman bace s3: 1, 37s
+spearman bace s4: 1, 33s
+spearman chembl_CHEMBL203 s0: 1, 34s
+spearman chembl_CHEMBL203 s1: 1, 39s
+spearman chembl_CHEMBL203 s2: 1, 39s
+spearman chembl_CHEMBL203 s3: 1, 33s
+spearman chembl_CHEMBL203 s4: 1, 34s
+spearman chembl_CHEMBL206 s0: 1, 39s
+spearman chembl_CHEMBL206 s1: 1, 39s
+spearman chembl_CHEMBL206 s2: 1, 34s
+spearman chembl_CHEMBL206 s3: 1, 35s
+spearman chembl_CHEMBL206 s4: 1, 38s
+spearman chembl_CHEMBL217 s0: 1, 36s
+spearman chembl_CHEMBL217 s1: 1, 33s
+spearman chembl_CHEMBL217 s2: 1, 33s
+spearman chembl_CHEMBL217 s3: 1, 33s
+spearman chembl_CHEMBL217 s4: 1, 33s
+spearman chembl_CHEMBL220 s0: 1, 33s
+spearman chembl_CHEMBL220 s1: 1, 32s
+spearman chembl_CHEMBL220 s2: 1, 37s
+spearman chembl_CHEMBL220 s3: 1, 31s
+spearman chembl_CHEMBL220 s4: 1, 33s
+spearman chembl_CHEMBL240 s0: 1, 34s
+spearman chembl_CHEMBL240 s1: 1, 32s
+spearman chembl_CHEMBL240 s2: 1, 32s
+spearman chembl_CHEMBL240 s3: 1, 33s
+spearman chembl_CHEMBL240 s4: 1, 35s
+spearman chembl_CHEMBL279 s0: 1, 33s
+spearman chembl_CHEMBL279 s1: 1, 38s
+spearman chembl_CHEMBL279 s2: 1, 34s
+spearman chembl_CHEMBL279 s3: 1, 34s
+spearman chembl_CHEMBL279 s4: 1, 34s
+spearman chembl_CHEMBL2971 s0: 1, 35s
+spearman chembl_CHEMBL2971 s1: 1, 33s
+spearman chembl_CHEMBL2971 s2: 1, 34s
+spearman chembl_CHEMBL2971 s3: 1, 33s
+spearman chembl_CHEMBL2971 s4: 1, 31s
+spearman chembl_CHEMBL301 s0: 1, 33s
+spearman chembl_CHEMBL301 s1: 1, 33s
+spearman chembl_CHEMBL301 s2: 1, 33s
+spearman chembl_CHEMBL301 s3: 1, 32s
+spearman chembl_CHEMBL301 s4: 1, 35s
+spearman esol s0: 1, 35s
+spearman esol s1: 1, 34s
+spearman esol s2: 1, 33s
+spearman esol s3: 1, 35s
+spearman esol s4: 1, 36s
+spearman lipophilicity s0: 1, 34s
+spearman lipophilicity s1: 1, 33s
+spearman lipophilicity s2: 1, 30s
+spearman lipophilicity s3: 1, 34s
+spearman lipophilicity s4: 1, 34s

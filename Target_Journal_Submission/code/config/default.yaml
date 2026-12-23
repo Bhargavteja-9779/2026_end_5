@@ -1,0 +1,26 @@
+master_seed: 20261223
+train_seeds: [0, 1, 2, 3, 4]
+train_fraction: 0.5
+min_molecules: 800
+max_molecules: 8000        # cap (random, seeded) to keep CPU cost bounded; documented in data audit
+moleculenet:
+  esol:         {url: "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/delaney-processed.csv", smiles: smiles, label: "measured log solubility in mols per litre"}
+  lipophilicity: {url: "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/Lipophilicity.csv", smiles: smiles, label: exp}
+  freesolv:     {url: "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/SAMPL.csv", smiles: smiles, label: expt}
+  bace:         {url: "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/bace.csv", smiles: mol, label: pIC50}
+chembl_targets: [CHEMBL203, CHEMBL217, CHEMBL240, CHEMBL301, CHEMBL2971, CHEMBL206, CHEMBL220, CHEMBL279]
+models: [ridge, rf, lgbm, mlp, knn]
+model_params:                      # fixed a priori; NOT tuned on any pool (pre-registration)
+  ridge: {alpha: 10.0}
+  rf:    {n_estimators: 200, max_features: sqrt, min_samples_leaf: 1}
+  lgbm:  {n_estimators: 400, learning_rate: 0.05, num_leaves: 31, subsample: 0.8, subsample_freq: 1, colsample_bytree: 0.3}
+  mlp:   {hidden: [256, 128], alpha: 0.001, max_iter: 200}
+  knn:   {k: 5}
+pairs: [[rf, lgbm], [rf, ridge], [knn, rf], [lgbm, mlp]]   # pre-specified model pairs for paired comparison
+m_grid: [5, 10, 20, 40, 80, 160]
+B: 500
+B_sens: [200, 2000]
+B_spearman: 200
+R_full: 1000
+R_spearman: 150
+R_quick: 40

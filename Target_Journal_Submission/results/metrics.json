@@ -1,0 +1,310 @@
+{
+ "description": "Headline metrics (coverage of nominal 95% intervals for MAE; mean over datasets). Source: results/coverage_by_m_method.csv",
+ "coverage_by_method_and_m": {
+  "clu_boot": {
+   "5": {
+    "coverage": 0.7896,
+    "ci_lo": 0.7697,
+    "ci_hi": 0.8062,
+    "n_datasets": 11
+   },
+   "10": {
+    "coverage": 0.85,
+    "ci_lo": 0.8264,
+    "ci_hi": 0.8689,
+    "n_datasets": 11
+   },
+   "20": {
+    "coverage": 0.8757,
+    "ci_lo": 0.8411,
+    "ci_hi": 0.9012,
+    "n_datasets": 11
+   },
+   "40": {
+    "coverage": 0.9081,
+    "ci_lo": 0.8921,
+    "ci_hi": 0.9211,
+    "n_datasets": 8
+   },
+   "80": {
+    "coverage": 0.9124,
+    "ci_lo": 0.8883,
+    "ci_hi": 0.9304,
+    "n_datasets": 6
+   },
+   "160": {
+    "coverage": 0.9097,
+    "ci_lo": 0.8526,
+    "ci_hi": 0.9434,
+    "n_datasets": 3
+   }
+  },
+  "clu_cr_fpc": {
+   "5": {
+    "coverage": 0.8463,
+    "ci_lo": 0.8311,
+    "ci_hi": 0.8605,
+    "n_datasets": 11
+   },
+   "10": {
+    "coverage": 0.8417,
+    "ci_lo": 0.8201,
+    "ci_hi": 0.8605,
+    "n_datasets": 11
+   },
+   "20": {
+    "coverage": 0.8425,
+    "ci_lo": 0.8052,
+    "ci_hi": 0.8719,
+    "n_datasets": 11
+   },
+   "40": {
+    "coverage": 0.8795,
+    "ci_lo": 0.8626,
+    "ci_hi": 0.8949,
+    "n_datasets": 8
+   },
+   "80": {
+    "coverage": 0.8932,
+    "ci_lo": 0.8671,
+    "ci_hi": 0.9139,
+    "n_datasets": 6
+   },
+   "160": {
+    "coverage": 0.8937,
+    "ci_lo": 0.8349,
+    "ci_hi": 0.9291,
+    "n_datasets": 3
+   }
+  },
+  "clu_cr_t": {
+   "5": {
+    "coverage": 0.8473,
+    "ci_lo": 0.8325,
+    "ci_hi": 0.8613,
+    "n_datasets": 11
+   },
+   "10": {
+    "coverage": 0.8441,
+    "ci_lo": 0.8234,
+    "ci_hi": 0.8625,
+    "n_datasets": 11
+   },
+   "20": {
+    "coverage": 0.8486,
+    "ci_lo": 0.8145,
+    "ci_hi": 0.8756,
+    "n_datasets": 11
+   },
+   "40": {
+    "coverage": 0.8853,
+    "ci_lo": 0.8675,
+    "ci_hi": 0.9012,
+    "n_datasets": 8
+   },
+   "80": {
+    "coverage": 0.9008,
+    "ci_lo": 0.8743,
+    "ci_hi": 0.9221,
+    "n_datasets": 6
+   },
+   "160": {
+    "coverage": 0.907,
+    "ci_lo": 0.847,
+    "ci_hi": 0.9418,
+    "n_datasets": 3
+   }
+  },
+  "clu_cr_z": {
+   "5": {
+    "coverage": 0.7565,
+    "ci_lo": 0.7398,
+    "ci_hi": 0.7731,
+    "n_datasets": 11
+   },
+   "10": {
+    "coverage": 0.8015,
+    "ci_lo": 0.7787,
+    "ci_hi": 0.8218,
+    "n_datasets": 11
+   },
+   "20": {
+    "coverage": 0.8274,
+    "ci_lo": 0.7914,
+    "ci_hi": 0.8559,
+    "n_datasets": 11
+   },
+   "40": {
+    "coverage": 0.876,
+    "ci_lo": 0.8578,
+    "ci_hi": 0.8924,
+    "n_datasets": 8
+   },
+   "80": {
+    "coverage": 0.8965,
+    "ci_lo": 0.8697,
+    "ci_hi": 0.918,
+    "n_datasets": 6
+   },
+   "160": {
+    "coverage": 0.905,
+    "ci_lo": 0.8447,
+    "ci_hi": 0.94,
+    "n_datasets": 3
+   }
+  },
+  "clu_jack_t": {
+   "5": {
+    "coverage": 0.8854,
+    "ci_lo": 0.8711,
+    "ci_hi": 0.8973,
+    "n_datasets": 11
+   },
+   "10": {
+    "coverage": 0.8846,
+    "ci_lo": 0.8656,
+    "ci_hi": 0.9006,
+    "n_datasets": 11
+   },
+   "20": {
+    "coverage": 0.8855,
+    "ci_lo": 0.8543,
+    "ci_hi": 0.9093,
+    "n_datasets": 11
+   },
+   "40": {
+    "coverage": 0.9115,
+    "ci_lo": 0.8942,
+    "ci_hi": 0.9261,
+    "n_datasets": 8
+   },
+   "80": {
+    "coverage": 0.9161,
+    "ci_lo": 0.8904,
+    "ci_hi": 0.9366,
+    "n_datasets": 6
+   },
+   "160": {
+    "coverage": 0.916,
+    "ci_lo": 0.8542,
+    "ci_hi": 0.9483,
+    "n_datasets": 3
+   }
+  },
+  "deff_icc": {
+   "5": {
+    "coverage": 0.8917,
+    "ci_lo": 0.8764,
+    "ci_hi": 0.9053,
+    "n_datasets": 11
+   },
+   "10": {
+    "coverage": 0.8671,
+    "ci_lo": 0.8456,
+    "ci_hi": 0.8864,
+    "n_datasets": 11
+   },
+   "20": {
+    "coverage": 0.8391,
+    "ci_lo": 0.8029,
+    "ci_hi": 0.8693,
+    "n_datasets": 11
+   },
+   "40": {
+    "coverage": 0.8389,
+    "ci_lo": 0.8148,
+    "ci_hi": 0.8643,
+    "n_datasets": 8
+   },
+   "80": {
+    "coverage": 0.8238,
+    "ci_lo": 0.7869,
+    "ci_hi": 0.8645,
+    "n_datasets": 6
+   },
+   "160": {
+    "coverage": 0.7961,
+    "ci_lo": 0.7076,
+    "ci_hi": 0.8821,
+    "n_datasets": 3
+   }
+  },
+  "mol_boot": {
+   "5": {
+    "coverage": 0.7366,
+    "ci_lo": 0.7197,
+    "ci_hi": 0.7539,
+    "n_datasets": 11
+   },
+   "10": {
+    "coverage": 0.7601,
+    "ci_lo": 0.7376,
+    "ci_hi": 0.7833,
+    "n_datasets": 11
+   },
+   "20": {
+    "coverage": 0.7496,
+    "ci_lo": 0.7149,
+    "ci_hi": 0.7832,
+    "n_datasets": 11
+   },
+   "40": {
+    "coverage": 0.7507,
+    "ci_lo": 0.7184,
+    "ci_hi": 0.7873,
+    "n_datasets": 8
+   },
+   "80": {
+    "coverage": 0.7359,
+    "ci_lo": 0.6903,
+    "ci_hi": 0.7909,
+    "n_datasets": 6
+   },
+   "160": {
+    "coverage": 0.7062,
+    "ci_lo": 0.6384,
+    "ci_hi": 0.7994,
+    "n_datasets": 3
+   }
+  },
+  "mol_t": {
+   "5": {
+    "coverage": 0.8148,
+    "ci_lo": 0.7967,
+    "ci_hi": 0.8332,
+    "n_datasets": 11
+   },
+   "10": {
+    "coverage": 0.7962,
+    "ci_lo": 0.773,
+    "ci_hi": 0.82,
+    "n_datasets": 11
+   },
+   "20": {
+    "coverage": 0.7692,
+    "ci_lo": 0.7334,
+    "ci_hi": 0.8035,
+    "n_datasets": 11
+   },
+   "40": {
+    "coverage": 0.7625,
+    "ci_lo": 0.73,
+    "ci_hi": 0.7992,
+    "n_datasets": 8
+   },
+   "80": {
+    "coverage": 0.7448,
+    "ci_lo": 0.6986,
+    "ci_hi": 0.8001,
+    "n_datasets": 6
+   },
+   "160": {
+    "coverage": 0.7123,
+    "ci_lo": 0.642,
+    "ci_hi": 0.8064,
+    "n_datasets": 3
+   }
+  }
+ },
+ "note": "coverage values are proportions; the manuscript prints percentages"
+}

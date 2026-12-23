@@ -1,0 +1,57 @@
+Comput Methods Programs Biomed {'n': 300, 'median': 194.5, 'q1': 143, 'q3': 257, 'frac_le_72': 0.03, 'min': 59, 'max': 747}
+Front Genet {'n': 300, 'median': 69.0, 'q1': 47, 'q3': 103, 'frac_le_72': 0.533, 'min': 16, 'max': 318}
+PLoS One {'n': 293, 'median': 173, 'q1': 128, 'q3': 251, 'frac_le_72': 0.044, 'min': 3, 'max': 615}
+J Comput Biol {'n': 0, 'note': 'insufficient date-stamped records'}
+Brief Funct Genomics {'n': 125, 'median': 117, 'q1': 84, 'q3': 164, 'frac_le_72': 0.176, 'min': 1, 'max': 581}
+Med Image Anal {'n': 300, 'median': 229.5, 'q1': 170, 'q3': 307, 'frac_le_72': 0.003, 'min': 67, 'max': 675}
+{
+ "Comput Methods Programs Biomed": {
+  "n": 300,
+  "median": 194.5,
+  "q1": 143,
+  "q3": 257,
+  "frac_le_72": 0.03,
+  "min": 59,
+  "max": 747
+ },
+ "Front Genet": {
+  "n": 300,
+  "median": 69.0,
+  "q1": 47,
+  "q3": 103,
+  "frac_le_72": 0.533,
+  "min": 16,
+  "max": 318
+ },
+ "PLoS One": {
+  "n": 293,
+  "median": 173,
+  "q1": 128,
+  "q3": 251,
+  "frac_le_72": 0.044,
+  "min": 3,
+  "max": 615
+ },
+ "J Comput Biol": {
+  "n": 0,
+  "note": "insufficient date-stamped records"
+ },
+ "Brief Funct Genomics": {
+  "n": 125,
+  "median": 117,
+  "q1": 84,
+  "q3": 164,
+  "frac_le_72": 0.176,
+  "min": 1,
+  "max": 581
+ },
+ "Med Image Anal": {
+  "n": 300,
+  "median": 229.5,
+  "q1": 170,
+  "q3": 307,
+  "frac_le_72": 0.003,
+  "min": 67,
+  "max": 675
+ }
+}

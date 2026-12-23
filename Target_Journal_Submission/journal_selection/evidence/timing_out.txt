@@ -1,0 +1,152 @@
+Brief Bioinform {'n': 299, 'median': 126, 'q1': 90, 'q3': 178, 'frac_le_72': 0.124, 'min': 4, 'max': 626}
+Bioinformatics {'n': 300, 'median': 164.0, 'q1': 133, 'q3': 216, 'frac_le_72': 0.007, 'min': 62, 'max': 652}
+J Cheminform {'n': 299, 'median': 136, 'q1': 107, 'q3': 174, 'frac_le_72': 0.05, 'min': 44, 'max': 459}
+J Biomed Inform {'n': 300, 'median': 147.0, 'q1': 116, 'q3': 187, 'frac_le_72': 0.03, 'min': 37, 'max': 405}
+BMC Bioinformatics {'n': 298, 'median': 140.0, 'q1': 99, 'q3': 221, 'frac_le_72': 0.107, 'min': 30, 'max': 900}
+Gigascience {'n': 291, 'median': 177, 'q1': 130, 'q3': 232, 'frac_le_72': 0.082, 'min': 7, 'max': 699}
+J Chem Inf Model {'n': 298, 'median': 85.0, 'q1': 64, 'q3': 113, 'frac_le_72': 0.326, 'min': 5, 'max': 226}
+Artif Intell Med {'n': 300, 'median': 270.5, 'q1': 168, 'q3': 380, 'frac_le_72': 0.01, 'min': 28, 'max': 933}
+Comput Biol Med {'n': 251, 'median': 112, 'q1': 76, 'q3': 181, 'frac_le_72': 0.219, 'min': 22, 'max': 842}
+PLoS Comput Biol {'n': 273, 'median': 196, 'q1': 147, 'q3': 274, 'frac_le_72': 0.004, 'min': 62, 'max': 776}
+J Am Med Inform Assoc {'n': 294, 'median': 122.0, 'q1': 87, 'q3': 166, 'frac_le_72': 0.17, 'min': 0, 'max': 382}
+Bioinform Adv {'n': 300, 'median': 130.0, 'q1': 98, 'q3': 164, 'frac_le_72': 0.127, 'min': 8, 'max': 436}
+Database (Oxford) {'n': 284, 'median': 160.0, 'q1': 122, 'q3': 215, 'frac_le_72': 0.035, 'min': 24, 'max': 444}
+NAR Genom Bioinform {'n': 296, 'median': 151.5, 'q1': 114, 'q3': 199, 'frac_le_72': 0.074, 'min': 8, 'max': 576}
+Patterns (N Y) {'n': 222, 'median': 161.5, 'q1': 124, 'q3': 205, 'frac_le_72': 0.018, 'min': 14, 'max': 576}
+{
+ "Brief Bioinform": {
+  "n": 299,
+  "median": 126,
+  "q1": 90,
+  "q3": 178,
+  "frac_le_72": 0.124,
+  "min": 4,
+  "max": 626
+ },
+ "Bioinformatics": {
+  "n": 300,
+  "median": 164.0,
+  "q1": 133,
+  "q3": 216,
+  "frac_le_72": 0.007,
+  "min": 62,
+  "max": 652
+ },
+ "J Cheminform": {
+  "n": 299,
+  "median": 136,
+  "q1": 107,
+  "q3": 174,
+  "frac_le_72": 0.05,
+  "min": 44,
+  "max": 459
+ },
+ "J Biomed Inform": {
+  "n": 300,
+  "median": 147.0,
+  "q1": 116,
+  "q3": 187,
+  "frac_le_72": 0.03,
+  "min": 37,
+  "max": 405
+ },
+ "BMC Bioinformatics": {
+  "n": 298,
+  "median": 140.0,
+  "q1": 99,
+  "q3": 221,
+  "frac_le_72": 0.107,
+  "min": 30,
+  "max": 900
+ },
+ "Gigascience": {
+  "n": 291,
+  "median": 177,
+  "q1": 130,
+  "q3": 232,
+  "frac_le_72": 0.082,
+  "min": 7,
+  "max": 699
+ },
+ "J Chem Inf Model": {
+  "n": 298,
+  "median": 85.0,
+  "q1": 64,
+  "q3": 113,
+  "frac_le_72": 0.326,
+  "min": 5,
+  "max": 226
+ },
+ "Artif Intell Med": {
+  "n": 300,
+  "median": 270.5,
+  "q1": 168,
+  "q3": 380,
+  "frac_le_72": 0.01,
+  "min": 28,
+  "max": 933
+ },
+ "Comput Biol Med": {
+  "n": 251,
+  "median": 112,
+  "q1": 76,
+  "q3": 181,
+  "frac_le_72": 0.219,
+  "min": 22,
+  "max": 842
+ },
+ "PLoS Comput Biol": {
+  "n": 273,
+  "median": 196,
+  "q1": 147,
+  "q3": 274,
+  "frac_le_72": 0.004,
+  "min": 62,
+  "max": 776
+ },
+ "J Am Med Inform Assoc": {
+  "n": 294,
+  "median": 122.0,
+  "q1": 87,
+  "q3": 166,
+  "frac_le_72": 0.17,
+  "min": 0,
+  "max": 382
+ },
+ "Bioinform Adv": {
+  "n": 300,
+  "median": 130.0,
+  "q1": 98,
+  "q3": 164,
+  "frac_le_72": 0.127,
+  "min": 8,
+  "max": 436
+ },
+ "Database (Oxford)": {
+  "n": 284,
+  "median": 160.0,
+  "q1": 122,
+  "q3": 215,
+  "frac_le_72": 0.035,
+  "min": 24,
+  "max": 444
+ },
+ "NAR Genom Bioinform": {
+  "n": 296,
+  "median": 151.5,
+  "q1": 114,
+  "q3": 199,
+  "frac_le_72": 0.074,
+  "min": 8,
+  "max": 576
+ },
+ "Patterns (N Y)": {
+  "n": 222,
+  "median": 161.5,
+  "q1": 124,
+  "q3": 205,
+  "frac_le_72": 0.018,
+  "min": 14,
+  "max": 576
+ }
+}

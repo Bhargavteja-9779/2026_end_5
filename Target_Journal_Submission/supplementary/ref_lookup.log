@@ -1,0 +1,24 @@
+ash2025 (None, '10.1021/acs.jcim.5c01609.s001', 'Practically Significant Method Comparison Protocols for Machine Learni', '', '', None, None)
+ood2025 (None, '10.1021/acs.jcim.5c00475.s001', 'Evaluating Machine Learning Models for Molecular Property Prediction: ', '', '', None, None)
+yang2019 NO RESULT
+pernot2020 (2020, '10.1063/5.0006202', 'Probabilistic performance estimators for computational chemistry metho', 'Pernot; Savin', 'The Journal of Chemical Phys', '152', None)
+wu2018 (2018, '10.1039/c7sc02664a', 'MoleculeNet: a benchmark for molecular machine learning', 'Wu; Ramsundar; Feinberg; Gomes', 'Chemical Science', '9', '513-530')
+zdrazil2024 (2023, '10.1093/nar/gkad1004', 'The ChEMBL Database in 2023: a drug discovery platform spanning multip', 'Zdrazil; Felix; Hunter; Manners', 'Nucleic Acids Research', '52', 'D1180-D1192')
+bemis1996 (1996, '10.1021/jm9602928', 'The Properties of Known Drugs. 1. Molecular Frameworks', 'Bemis; Murcko', 'Journal of Medicinal Chemist', '39', '2887-2893')
+butina1999 (1999, '10.1021/ci9803381', "Unsupervised Data Base Clustering Based on Daylight's Fingerprint and ", 'Butina', 'Journal of Chemical Informat', '39', '747-750')
+rogers2010 NO RESULT
+sheridan2013 (2013, '10.1021/ci400084k', 'Time-Split Cross-Validation as a Method for Estimating the Goodness of', 'Sheridan', 'Journal of Chemical Informat', '53', '783-790')
+landrum2024 NO RESULT
+bell2002 (1963, '10.2307/2986659', 'Rapid Methods of Estimating Standard Errors of Stratified Multi-Stage ', 'Corlett', 'The Statistician', '13', '5')
+mackinnon1985 (1985, '10.1016/0304-4076(85)90158-7', 'Some heteroskedasticity-consistent covariance matrix estimators with i', 'MacKinnon; White', 'Journal of Econometrics', '29', '305-325')
+cameron2015 (2015, '10.3368/jhr.50.2.317', 'A Practitioner’s Guide to Cluster-Robust Inference', 'Colin Cameron; Miller', 'Journal of Human Resources', '50', '317-372')
+fieldwelsh2007 (2007, '10.1111/j.1467-9868.2007.00593.x', 'Bootstrapping Clustered Data', 'Field; Welsh', 'Journal of the Royal Statist', '69', '369-390')
+dietterich1998 (1998, '10.1162/089976698300017197', 'Approximate Statistical Tests for Comparing Supervised Classification ', 'Dietterich', 'Neural Computation', '10', '1895-1923')
+demsar2006 (None, '10.1021/acs.molpharmaceut.8b01297.s001', 'Multiple Machine Learning Comparisons of HIV Cell-based and Reverse Tr', '', '', None, None)
+pedregosa2011 NO RESULT
+holm1979 (1987, '10.2307/2532027', 'Correction: An Improved Sequentially Rejective Bonferroni Test Procedu', '', 'Biometrics', '43', '737')
+mcnemar1947 (1947, '10.1007/bf02295996', 'Note on the Sampling Error of the Difference Between Correlated Propor', 'McNemar', 'Psychometrika', '12', '153-157')
+bouthillier2021 (2026, '10.1515/9780691284309-010', '7 Replication in machine learning', '', 'The Emerging Science of Mach', None, '109-128')
+ke2017 (2023, '10.1007/s11053-023-10249-6', 'A Novel Scheme for Mapping of MVT-Type Pb–Zn Prospectivity: LightGBM, ', 'Hajihosseinlou; Maghsoudi; Ghezelbash', 'Natural Resources Research', '32', '2417-2438')
+kish1965 (1978, '10.1016/b978-0-12-513350-0.50006-5', 'On the Future of Survey Sampling', 'KISH', 'Survey Sampling and Measurem', None, '13-21')
+cochran1977 (1965, '10.2307/2528108', 'Sampling Techniques', '(W.T.F.); Cochran', 'Biometrics', '21', '508')

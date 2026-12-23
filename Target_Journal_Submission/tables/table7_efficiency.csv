@@ -1,0 +1,9 @@
+Method,Median ms per test set
+Molecule t-interval,0.0985234999006934
+Molecule bootstrap,3.22193400006654
+Cluster bootstrap,0.670364500138021
+"Cluster-robust, t(m-1)",0.1602254999397701
+"Cluster-robust, z",0.1575780001985549
+Design-effect (ICC),0.1585940001405106
+Cluster-robust + FPC,0.1138474999606842
+"Cluster jackknife, t(m-1)",0.0912405000690341

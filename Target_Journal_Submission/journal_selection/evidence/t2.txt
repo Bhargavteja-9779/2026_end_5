@@ -1,0 +1,62 @@
+J Chem Theory Comput {'n': 300, 'median': 86.0, 'q1': 67, 'q3': 108, 'frac_le_72': 0.303, 'min': 19, 'max': 198}
+Mol Inform {'n': 145, 'median': 117, 'q1': 80, 'q3': 163, 'frac_le_72': 0.228, 'min': 2, 'max': 390}
+Commun Biol {'n': 289, 'median': 249, 'q1': 176, 'q3': 344, 'frac_le_72': 0.007, 'min': 39, 'max': 1116}
+iScience {'n': 277, 'median': 199, 'q1': 137, 'q3': 287, 'frac_le_72': 0.022, 'min': 25, 'max': 936}
+Cell Rep Methods {'n': 300, 'median': 220.5, 'q1': 168, 'q3': 307, 'frac_le_72': 0.013, 'min': 1, 'max': 898}
+Neural Netw {'n': 300, 'median': 219.5, 'q1': 168, 'q3': 297, 'frac_le_72': 0.01, 'min': 55, 'max': 642}
+{
+ "J Chem Theory Comput": {
+  "n": 300,
+  "median": 86.0,
+  "q1": 67,
+  "q3": 108,
+  "frac_le_72": 0.303,
+  "min": 19,
+  "max": 198
+ },
+ "Mol Inform": {
+  "n": 145,
+  "median": 117,
+  "q1": 80,
+  "q3": 163,
+  "frac_le_72": 0.228,
+  "min": 2,
+  "max": 390
+ },
+ "Commun Biol": {
+  "n": 289,
+  "median": 249,
+  "q1": 176,
+  "q3": 344,
+  "frac_le_72": 0.007,
+  "min": 39,
+  "max": 1116
+ },
+ "iScience": {
+  "n": 277,
+  "median": 199,
+  "q1": 137,
+  "q3": 287,
+  "frac_le_72": 0.022,
+  "min": 25,
+  "max": 936
+ },
+ "Cell Rep Methods": {
+  "n": 300,
+  "median": 220.5,
+  "q1": 168,
+  "q3": 307,
+  "frac_le_72": 0.013,
+  "min": 1,
+  "max": 898
+ },
+ "Neural Netw": {
+  "n": 300,
+  "median": 219.5,
+  "q1": 168,
+  "q3": 297,
+  "frac_le_72": 0.01,
+  "min": 55,
+  "max": 642
+ }
+}

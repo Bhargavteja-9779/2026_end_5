@@ -1,0 +1,27 @@
+{
+ "words_main_and_refs": 6294,
+ "n_refs": 20,
+ "refs": [
+  "wu2018",
+  "yang2019",
+  "sheridan2013",
+  "bouthillier2021",
+  "ash2025",
+  "fooladi2025",
+  "pernot2020",
+  "landrum2024",
+  "kish1965",
+  "cochran1977",
+  "mackinnon1985",
+  "cameron2015",
+  "bell2002",
+  "fieldwelsh2007",
+  "zdrazil2024",
+  "bemis1996",
+  "butina1999",
+  "rogers2010",
+  "ke2017",
+  "pedregosa2011"
+ ],
+ "numbers_used": 687
+}

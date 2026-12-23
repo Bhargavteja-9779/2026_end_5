@@ -1,0 +1,258 @@
+{
+ "n_rows_raw_results": 99904,
+ "mcnemar_mol_boot_vs_clu_cr_t": {
+  "n_cells": 275,
+  "n_sig_holm": 270,
+  "n_a_only_gt_b_only": 1
+ },
+ "dataset_level_clu_cr_t_minus_mol_boot_coverage_pp": {
+  "n_datasets": 11,
+  "mean_pp": 9.895272727272728,
+  "ci": [
+   8.307581818181818,
+   11.464372727272726
+  ],
+  "wilcoxon_p": 0.0009765625,
+  "matched_pairs_rank_biserial": 1.0
+ },
+ "mcnemar_mol_boot_vs_clu_boot": {
+  "n_cells": 275,
+  "n_sig_holm": 275,
+  "n_a_only_gt_b_only": 1
+ },
+ "dataset_level_clu_boot_minus_mol_boot_coverage_pp": {
+  "n_datasets": 11,
+  "mean_pp": 12.609090909090911,
+  "ci": [
+   10.621763636363637,
+   14.568036363636365
+  ],
+  "wilcoxon_p": 0.0009765625,
+  "matched_pairs_rank_biserial": 1.0
+ },
+ "mcnemar_clu_cr_t_vs_clu_boot": {
+  "n_cells": 275,
+  "n_sig_holm": 122,
+  "n_a_only_gt_b_only": 24
+ },
+ "dataset_level_clu_boot_minus_clu_cr_t_coverage_pp": {
+  "n_datasets": 11,
+  "mean_pp": 2.7138181818181843,
+  "ci": [
+   2.062172727272731,
+   3.396009090909091
+  ],
+  "wilcoxon_p": 0.0009765625,
+  "matched_pairs_rank_biserial": 1.0
+ },
+ "exp5_lodo": {
+  "n_datasets": 11,
+  "feature_results": {
+   "mean_cluster_size": {
+    "lodo_rmse_log": 0.09006481216822985,
+    "baseline_rmse_log": 0.13721361891654785,
+    "spearman": 0.5363636363636364,
+    "perm_p": 0.0898
+   },
+   "singleton_frac": {
+    "lodo_rmse_log": 0.07947976259162862,
+    "baseline_rmse_log": 0.13721361891654785,
+    "spearman": 0.6090909090909091,
+    "perm_p": 0.0576
+   },
+   "gini": {
+    "lodo_rmse_log": 0.0920206438962391,
+    "baseline_rmse_log": 0.13721361891654785,
+    "spearman": 0.41818181818181827,
+    "perm_p": 0.1806
+   },
+   "max_share": {
+    "lodo_rmse_log": 0.1452521555514153,
+    "baseline_rmse_log": 0.13721361891654785,
+    "spearman": -0.8272727272727273,
+    "perm_p": 0.0014
+   }
+  }
+ },
+ "exp8_error_analysis": {
+  "clu_cr_t": {
+   "m20": {
+    "n_cells": 275,
+    "spearman_cov_vs_maxshare": -0.06259821483736706,
+    "spearman_cov_vs_nS": -0.1297294772652155,
+    "frac_cells_below_0p90": 0.8290909090909091,
+    "frac_cells_below_0p80": 0.11636363636363636,
+    "frac_cells_ge_0p93": 0.02909090909090909
+   },
+   "m80": {
+    "n_cells": 150,
+    "spearman_cov_vs_maxshare": 0.09828572842190926,
+    "spearman_cov_vs_nS": 0.036108734487796126,
+    "frac_cells_below_0p90": 0.29333333333333333,
+    "frac_cells_below_0p80": 0.05333333333333334,
+    "frac_cells_ge_0p93": 0.17333333333333334
+   }
+  },
+  "clu_boot": {
+   "m20": {
+    "n_cells": 275,
+    "spearman_cov_vs_maxshare": 0.12741747369657014,
+    "spearman_cov_vs_nS": 0.009105837540445073,
+    "frac_cells_below_0p90": 0.5163636363636364,
+    "frac_cells_below_0p80": 0.08363636363636363,
+    "frac_cells_ge_0p93": 0.02909090909090909
+   },
+   "m80": {
+    "n_cells": 150,
+    "spearman_cov_vs_maxshare": 0.15539353516254117,
+    "spearman_cov_vs_nS": 0.109886819065467,
+    "frac_cells_below_0p90": 0.18,
+    "frac_cells_below_0p80": 0.04666666666666667,
+    "frac_cells_ge_0p93": 0.3466666666666667
+   }
+  },
+  "clu_jack_t": {
+   "m20": {
+    "n_cells": 275,
+    "spearman_cov_vs_maxshare": 0.08076008857085927,
+    "spearman_cov_vs_nS": -0.012057389118471708,
+    "frac_cells_below_0p90": 0.41818181818181815,
+    "frac_cells_below_0p80": 0.07272727272727272,
+    "frac_cells_ge_0p93": 0.16727272727272727
+   },
+   "m80": {
+    "n_cells": 150,
+    "spearman_cov_vs_maxshare": 0.2100482536282576,
+    "spearman_cov_vs_nS": 0.13750679872922245,
+    "frac_cells_below_0p90": 0.19333333333333333,
+    "frac_cells_below_0p80": 0.04666666666666667,
+    "frac_cells_ge_0p93": 0.44666666666666666
+   }
+  }
+ },
+ "exp8b_error_concentration_posthoc": {
+  "clu_cr_t": {
+   "n_cells": 275,
+   "spearman_cov_vs_top5_share": -0.4186525488068416,
+   "spearman_cov_vs_n_clusters": -0.06322626144039327,
+   "spearman_within_dataset": -0.6993468672623318,
+   "spearman_top5_vs_n_clusters": -0.7109974681001839
+  },
+  "clu_jack_t": {
+   "n_cells": 275,
+   "spearman_cov_vs_top5_share": -0.3290282703667088,
+   "spearman_cov_vs_n_clusters": -0.07776476131630883,
+   "spearman_within_dataset": -0.5697333923515272,
+   "spearman_top5_vs_n_clusters": -0.7109974681001839
+  },
+  "clu_boot": {
+   "n_cells": 275,
+   "spearman_cov_vs_top5_share": -0.24243226522949143,
+   "spearman_cov_vs_n_clusters": -0.12558229212621114,
+   "spearman_within_dataset": -0.5043235057746402,
+   "spearman_top5_vs_n_clusters": -0.7109974681001839
+  }
+ },
+ "exp6_efficiency": [
+  {
+   "method": "mol_t",
+   "n": 208,
+   "clusters": 20,
+   "series": 14,
+   "B": 500,
+   "median_ms": 0.09852349990069342,
+   "iqr_ms": [
+    0.09486699991612113,
+    0.10748900001544825
+   ]
+  },
+  {
+   "method": "mol_boot",
+   "n": 208,
+   "clusters": 20,
+   "series": 14,
+   "B": 500,
+   "median_ms": 3.2219340000665397,
+   "iqr_ms": [
+    3.152054749875788,
+    3.8918500001727807
+   ]
+  },
+  {
+   "method": "clu_boot",
+   "n": 208,
+   "clusters": 20,
+   "series": 14,
+   "B": 500,
+   "median_ms": 0.670364500138021,
+   "iqr_ms": [
+    0.6272274999901128,
+    0.721245499903489
+   ]
+  },
+  {
+   "method": "clu_cr_t",
+   "n": 208,
+   "clusters": 20,
+   "series": 14,
+   "B": 500,
+   "median_ms": 0.1602254999397701,
+   "iqr_ms": [
+    0.15612274989962316,
+    0.1821195000957232
+   ]
+  },
+  {
+   "method": "clu_cr_z",
+   "n": 208,
+   "clusters": 20,
+   "series": 14,
+   "B": 500,
+   "median_ms": 0.15757800019855495,
+   "iqr_ms": [
+    0.15482249978049367,
+    0.16136399995048123
+   ]
+  },
+  {
+   "method": "deff_icc",
+   "n": 208,
+   "clusters": 20,
+   "series": 14,
+   "B": 500,
+   "median_ms": 0.15859400014051062,
+   "iqr_ms": [
+    0.15491450017179886,
+    0.16274450024411635
+   ]
+  },
+  {
+   "method": "clu_cr_fpc",
+   "n": 208,
+   "clusters": 20,
+   "series": 14,
+   "B": 500,
+   "median_ms": 0.11384749996068422,
+   "iqr_ms": [
+    0.1122554999710701,
+    0.11884649995863583
+   ]
+  },
+  {
+   "method": "clu_jack_t",
+   "n": 208,
+   "clusters": 20,
+   "series": 14,
+   "B": 500,
+   "median_ms": 0.09124050006903417,
+   "iqr_ms": [
+    0.09069924988125422,
+    0.09658074986873544
+   ]
+  }
+ ],
+ "exp7_variance": {
+  "median_ratio_test_over_between": 48.754957619809055,
+  "n_datasets": 11
+ }
+}
