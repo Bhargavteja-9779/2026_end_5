@@ -27,3 +27,7 @@ KEY REJECTION RISKS: novelty (benchmark-methodology topics are crowded in 2025-2
 ## Additional verification attempts (this session)
 - ACS 2026 metrics press release (axial.acs.org, June 2026): does not mention JCIM; gives only a portfolio median JIF of 5.5. JCIM's JIF/quartile therefore remains unverified from a primary source. Third-party aggregators report about 6.4 for 2025 and disagree on category and quartile.
 - JCIM author guidelines (length limits, data/code policy, APC): not retrievable here. The manuscript is formatted generically (title, abstract, graphical abstract, Introduction, Methods, Results and Discussion, Conclusions, Data and Software Availability, references) and must be checked against the ACS guidelines before submission.
+
+
+## User decision (2026-12-23)
+The user reviewed the finding that the 72-day acceptance cap is not met by any Q1/high-impact journal measured (JCIM median 85 days) and instructed: **keep JCIM**. The cap is waived by the user, not satisfied. Journal metrics, article charge and author guidelines remain UNVERIFIED (a further search found no authoritative page).

@@ -2,18 +2,20 @@
 
 Date of audit: 2026-12-23 (updated after revision round 11: confirmatory replication, calibration, fixed-split diagnostic). Author of all work and of this audit: the autonomous AI research agent. Nothing here is independent human review.
 
-## 1. Determination
+## 1. Determination (updated after the user's decision to keep JCIM)
 
-**NOT READY FOR SUBMISSION as it stands.** The study, code and manuscript are complete, internally consistent and honest about their weaknesses. Submission is blocked by items that the agent cannot or should not decide:
+**User decision (2026-12-23): keep the Journal of Chemical Information and Modeling although its measured median to acceptance (85 days; 32.6% of papers within 72 days) exceeds the 72-day cap.** The cap is therefore *waived by the user, not met*; no acceptance-time guarantee exists or is claimed.
 
-| # | Blocking item | Who must act |
+**Determination: scientifically and editorially complete, but NOT yet submittable by this agent.** The remaining blockers are items only the submitting author can supply or check:
+
+| # | Remaining item | Who must act |
 |---|---|---|
-| 1 | **The user's hard limit of 72 days to final acceptance is not met by the selected journal.** Measured submission-to-acceptance for JCIM: median 85 d (IQR 64-113), 32.6% of recent papers within 72 d. No journal with a Q1/high-impact profile and a measured median at or below 72 d was found. The only measured journal under 72 d (Frontiers in Genetics, 69 d) was rejected on impact and fit. No journal can guarantee acceptance time. | User: accept JCIM with this risk, or choose another journal |
-| 2 | JCIM's JCR quartile, impact factor, APC and current author guidelines are **unverified** (Clarivate and ACS pages not retrievable). Third-party sources say IF about 6.4 (2025). | Submitting author |
-| 3 | Author names, affiliations, ORCID, funding, conflicts of interest, and the permanent code/data archive (DOI) are placeholders. | Submitting author |
-| 4 | The work was produced by an AI agent; the journal's AI-use policy has not been checked and a human must verify the content. | Submitting author |
+| 1 | JCIM impact factor, JCR quartile, article charge, article-length and graphic requirements and current author guidelines are **unverified** (one more search this round found no authoritative page; a 2021 ACS data/software-policy editorial, doi 10.1021/acs.jcim.0c01389, was pointed to but not read). Third-party sources say IF about 6.4 (2025). | Submitting author |
+| 2 | Author names, affiliations, ORCID, funding, conflicts of interest and a permanent code/data archive (e.g. a Zenodo DOI) are placeholders. | Submitting author |
+| 3 | The work was produced by an AI agent; a human must verify the content and confirm JCIM's AI-use policy. | Submitting author |
+| 4 | Length: about 8,200 words including references and 11 tables / 8 figures; trim if the journal's limits require. | Submitting author |
 
-If the user accepts items 1-2 and completes 3-4, the manuscript could go forward; that decision is theirs. There is no guarantee of acceptance and the rejection risk below is substantial.
+Once items 1-4 are done the package can be submitted. There is no guarantee of acceptance and the rejection risk below is substantial.
 
 ## 2. Rejection-risk report (qualitative; no probability is claimed)
 
