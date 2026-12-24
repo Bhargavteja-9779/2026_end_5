@@ -93,3 +93,6 @@ Selected: Journal of Chemical Information and Modeling (ACS). Scope fit is the b
 * The official JCIM guidelines page was partly read (see `journal_selection/journal_verification.md`): Articles have no stated length limit; a Data Availability Statement is required; AI tools cannot be authors and AI use must be disclosed; title preferably 12 words or fewer; a 3-4 sentence abstract is mentioned. Impact factor, quartile and article charge remain unverified.
 * Title shortened to 11 words; short abstract variant and an author checklist (`REVIEW/submission_checklist_for_author.md`) added; disclosure section renamed.
 * Determination unchanged: items 1-4 of section 1 still need the submitting author.
+
+## 15. Final integrity re-check (2026-12-24)
+`python run_all.py --mode quick --skip-download` re-run on the final code: exit 0 in 39 s; 62 tests pass; DOCX/PDF built from the final text. No further experiments were run because the remaining risks (journal fit and metrics, 72-day cap, author-supplied items, moderate novelty, no pretrained models, no measurable coverage on fixed splits) are not removable by additional computation.
