@@ -187,6 +187,7 @@ for blk in MT.SI_BLOCKS:
     elif blk[0] == "p": para(blk[1])
 para("Further Supporting Information in the code package: PREREGISTRATION.md with SHA-256 and amendments; DATA_AUDIT.json; PROVENANCE.json (source URLs, SHA-256 of downloads); raw per-test-set results; the reference-verification ledger.", spacing=1.0)
 
+open(os.path.join(SUB, "manuscript", "abstract_short_4_sentences.txt"), "w").write(re.sub(r"<[^>]+>", "", resolve(MT.ABSTRACT_SHORT)).replace("&ndash;", "-") + "\n")
 out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(SUB, "manuscript", "Final_Manuscript.docx")
 os.makedirs(os.path.dirname(out), exist_ok=True); doc.save(out)
 words = len(re.sub(r"\s+", " ", " ".join(p.text for p in doc.paragraphs)).split())

@@ -1,6 +1,6 @@
 # Cluster-aware uncertainty for model evaluation on chemical benchmarks - code package
 
-Reproduces every number, table and figure of the manuscript *Do Molecule-Level Confidence Intervals Overstate Certainty? Cluster-Aware Uncertainty for Model Evaluation on Chemical Benchmarks*.
+Reproduces every number, table and figure of the manuscript *Do Molecule-Level Confidence Intervals Overstate Certainty on Chemical Benchmarks?*.
 
 ## What it does
 1. Downloads public data (MoleculeNet ESOL, Lipophilicity, FreeSolv, BACE; ChEMBL IC50 data for eight targets) and records SHA-256 of each file (`data/raw/PROVENANCE.json`).

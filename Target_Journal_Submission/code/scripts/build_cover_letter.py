@@ -11,7 +11,7 @@ d = Document(); s = d.sections[0]; s.left_margin = s.right_margin = s.top_margin
 st = d.styles["Normal"]; st.font.name = "Times New Roman"; st.font.size = Pt(11.5)
 P = lambda t, b=False: (lambda p: (p.add_run(R(t)).__setattr__("bold", b), p)[1])(d.add_paragraph())
 P("[Date]"); P("The Editors\nJournal of Chemical Information and Modeling\nAmerican Chemical Society")
-P("Re: Submission of an Article, \u201cDo Molecule-Level Confidence Intervals Overstate Certainty? Cluster-Aware Uncertainty for Model Evaluation on Chemical Benchmarks\u201d", True)
+P("Re: Submission of an Article, \u201cDo Molecule-Level Confidence Intervals Overstate Certainty on Chemical Benchmarks?\u201d", True)
 P("Dear Editors,")
 P("We submit the above manuscript for consideration as an Article in the Journal of Chemical Information and Modeling.")
 P("Machine-learning papers in chemistry routinely attach confidence intervals to test-set metrics by resampling molecules, which assumes that test molecules are independent. They are not: molecules come in chemical series and model errors are correlated within a series. "

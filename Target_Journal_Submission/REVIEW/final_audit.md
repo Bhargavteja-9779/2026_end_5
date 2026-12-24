@@ -88,3 +88,8 @@ Selected: Journal of Chemical Information and Modeling (ACS). Scope fit is the b
 * Amendment 7 (hash recorded; written before paired-difference factors were computed): calibrated paired-difference intervals covered 94.2% (cluster-robust t) and 94.6% (jackknife) on 13 datasets not used to fit the factors; the uncalibrated jackknife already covered 93.4%. Exploratory because raw paired coverage had been seen.
 * Three secondary subsections moved to the Supporting Information; main text about 8,100 words (excluding tables and references), 40 PDF pages. Length limits of JCIM are unverified.
 * Determination unchanged: not submittable by this agent until the submitting author completes the items in section 1.
+
+## 14. Revision round 15 (guidelines check and housekeeping)
+* The official JCIM guidelines page was partly read (see `journal_selection/journal_verification.md`): Articles have no stated length limit; a Data Availability Statement is required; AI tools cannot be authors and AI use must be disclosed; title preferably 12 words or fewer; a 3-4 sentence abstract is mentioned. Impact factor, quartile and article charge remain unverified.
+* Title shortened to 11 words; short abstract variant and an author checklist (`REVIEW/submission_checklist_for_author.md`) added; disclosure section renamed.
+* Determination unchanged: items 1-4 of section 1 still need the submitting author.

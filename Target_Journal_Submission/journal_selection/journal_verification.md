@@ -39,3 +39,12 @@ Bioinformatics 5.5 (7/67; 11/85). The pages give ranks, not quartile labels.
 | JCIM ISSN | print 1549-9596, online 1549-960X (Crossref). Wikipedia lists web ISSN 1520-5142, which disagrees; Crossref value used |
 | JCIM APC / article limits / data policy | UNVERIFIED (ACS pages not retrievable). A secondary source points to a 2021 data/software-sharing policy (Merz et al., JCIM editorial, doi 10.1021/acs.jcim.0c01389) - to be read before submission |
 | Legitimacy | ACS is a major society publisher; JCIM is indexed in SCIE, Scopus, MEDLINE/PubMed (Wikipedia) |
+
+## Partial verification of JCIM author guidelines (2026-12-24)
+Source: researcher-resources.acs.org/publish/author_guidelines?coden=jcisd8 (page marked "Last updated: December 18, 2026"), fetched by a web-fetch helper that read about the first 40k of 80k characters verbatim and a model-written summary of the rest. The pubs.acs.org page returned 403 and the PDF version was not text-extractable. **Items below are therefore PARTLY verified; the submitting author must re-read the official page.**
+* Articles: no word, page or figure limit found. Letters (about 3500 words incl. references; 75-word abstract), Application Notes (4000 words) and Viewpoints (2000 words) have limits. Title "preferably 12 words or fewer"; "an abstract of 3-4 sentences is required" for general submissions (summary). A TOC graphic is stated as required for Perspectives, Reviews and Viewpoints; not stated for Articles.
+* ACS Research Data Policy Level 2: a Data Availability Statement is required at submission; code deposit rules point to an editorial (doi 10.1021/acs.jcim.0c01389), not read.
+* AI tools cannot be authors; AI use for text must be disclosed in the Acknowledgments (substantial use in Methods); an ACS AI policy page exists and was not read (summary).
+* Supporting Information: separate file, labelled "Supporting Information", placed before Acknowledgment and References. References may be in any style at submission if complete.
+* Not found: impact factor, JCR quartile, article publishing charge, required section order.
+Changes made in response: title shortened to 11 words; a 4-sentence abstract variant saved as `manuscript/abstract_short_4_sentences.txt`; "Acknowledgments and AI-use disclosure" section states that AI is not an author.

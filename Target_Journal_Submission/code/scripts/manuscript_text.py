@@ -1,7 +1,7 @@
 """Manuscript text. Every result number is a [[key]] resolved from results/*.csv|json by manuscript_numbers.compute(); citations are {{c:key,key}}.
 Block types: ('title',t) ('h1',t) ('h2',t) ('p',t) ('fig',file,caption) ('table',name,caption,note) ('list',[items])"""
 
-TITLE = "Do Molecule-Level Confidence Intervals Overstate Certainty? Cluster-Aware Uncertainty for Model Evaluation on Chemical Benchmarks"
+TITLE = "Do Molecule-Level Confidence Intervals Overstate Certainty on Chemical Benchmarks?"
 
 ABSTRACT = (
     "Confidence intervals for test-set metrics of molecular property models usually treat test molecules as independent, yet molecules belong to chemical series and model errors are correlated within a series. "
@@ -12,6 +12,13 @@ ABSTRACT = (
     "Widening the cluster-robust interval by a factor k(m) fixed on the original datasets gave [[cal_cr_20]]% coverage on the new datasets, [[ki_cal_cr]]% on six Ki datasets, [[aq_cal_cr]]% on a non-ChEMBL solubility set and [[gnn_nf_cr]]% for a graph network on datasets not used to fit k, at about [[cal_wratio_cr]] times the width of the molecule bootstrap. "
     "In a negative control with unique-scaffold test molecules all intervals were near nominal; deterministic scaffold splits have no scaffold clusters, but similarity clusters give a design effect of [[fs_b4_deff]]. "
     "Molecule-level intervals thus overstate certainty when test sets contain related molecules. We provide factors, a reporting protocol and open code."
+)
+
+ABSTRACT_SHORT = (
+    "Confidence intervals for test-set metrics of molecular property models usually treat test molecules as independent, although errors are correlated within chemical series. "
+    "In a pre-specified Monte Carlo study on [[n_datasets]] datasets and five model families, nominal 95% molecule-bootstrap intervals for the mean absolute error covered the true held-out value in only [[cov_mol_boot_20]]% of test sets of 20 scaffold clusters, and cluster-aware intervals reached [[cov_clu_cr_t_20]]&ndash;[[cov_clu_jack_t_20]]%. "
+    "Width factors fixed on the original datasets restored about 95% coverage on [[cf_n]] replication datasets, Ki data, a non-ChEMBL dataset and further model families (about 40 clusters or fewer). "
+    "We provide the factors, a reporting protocol and open code."
 )
 
 KEYWORDS = "uncertainty quantification; benchmark evaluation; confidence intervals; cluster sampling; design effect; scaffold split; QSAR"
@@ -218,8 +225,8 @@ BLOCKS = [
       "the pre-registration file with its hash, raw per-test-set results, logs and the reference-verification ledger accompany this submission as Supporting Information. A permanent public archive (for example, a Zenodo deposit with a DOI) has not yet been created and must be added by the submitting author before submission."),
 ("h1", "Supporting Information"),
 ("p", "Table S1 (per-dataset coverage, ICC and DEFF at m = 20), Table S2 (McNemar tests), Table S3 (computing time), Figures S1&ndash;S3 (efficiency, design effect versus cluster structure, dataset overview), the pre-registration and its seven amendments, the confirmatory-set, Ki-set and AqSolDB results and data audits, the data audit, and the reference-verification ledger."),
-("h1", "Disclosure"),
-("p", "AI assistance: the study design, code, analysis and first draft of this manuscript were produced by an autonomous AI research agent (Claude Code); no human performed the analyses. The submitting author is responsible for verifying the content and must confirm the journal&rsquo;s AI-use policy before submission. Author names, affiliations, funding and conflict-of-interest statements are placeholders to be completed by the submitting author."),
+("h1", "Acknowledgments and AI-use disclosure"),
+("p", "AI tools do not qualify for authorship and are not listed as authors. AI assistance: the study design, code, analysis and first draft of this manuscript were produced by an autonomous AI research agent (Claude Code); no human performed the analyses. The submitting author is responsible for verifying the content and must confirm the journal&rsquo;s AI-use policy before submission. Author names, affiliations, funding and conflict-of-interest statements are placeholders to be completed by the submitting author."),
 ]
 
 SI_BLOCKS = [
