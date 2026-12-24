@@ -96,3 +96,6 @@ Selected: Journal of Chemical Information and Modeling (ACS). Scope fit is the b
 
 ## 15. Final integrity re-check (2026-12-24)
 `python run_all.py --mode quick --skip-download` re-run on the final code: exit 0 in 39 s; 62 tests pass; DOCX/PDF built from the final text. No further experiments were run because the remaining risks (journal fit and metrics, 72-day cap, author-supplied items, moderate novelty, no pretrained models, no measurable coverage on fixed splits) are not removable by additional computation.
+
+## 16. Length reduction (2026-12-24)
+The Robustness subsection (misspecified clusters, label noise, B sensitivity, training fraction; former Table 5 and Figure 7) was moved to the Supporting Information as Table S4 and Figure S4; main tables and figures were renumbered (main text now Tables 1-10, Figures 1-7; about 7,900 words excluding tables and references; 41 PDF pages including SI). Numbering was checked against the PDF captions. No result changed.

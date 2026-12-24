@@ -185,6 +185,9 @@ add_fig("fig10_datasets", "Figure S3. Dataset overview: size after cleaning, sin
 for blk in MT.SI_BLOCKS:
     if blk[0] == "h2": doc.add_heading(ent(blk[1]), level=2)
     elif blk[0] == "p": para(blk[1])
+    elif blk[0] == "table": df_table(load_table(blk[1]), blk[2], blk[3])
+    elif blk[0] == "fig": add_fig(blk[1], blk[2])
+    elif blk[0] == "TRAINFRAC": trainfrac_block()
 para("Further Supporting Information in the code package: PREREGISTRATION.md with SHA-256 and amendments; DATA_AUDIT.json; PROVENANCE.json (source URLs, SHA-256 of downloads); raw per-test-set results; the reference-verification ledger.", spacing=1.0)
 
 open(os.path.join(SUB, "manuscript", "abstract_short_4_sentences.txt"), "w").write(re.sub(r"<[^>]+>", "", resolve(MT.ABSTRACT_SHORT)).replace("&ndash;", "-") + "\n")
