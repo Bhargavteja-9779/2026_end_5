@@ -162,6 +162,15 @@ def compute():
     N["gnn_cal_cr"] = p1(gn["cal20"]["clu_cr_t"]["mean"]); N["gnn_calmin_cr"] = p1(gn["cal20"]["clu_cr_t"]["min"]); N["gnn_cal_jk"] = p1(gn["cal20"]["clu_jack_t"]["mean"]); N["gnn_calmin_jk"] = p1(gn["cal20"]["clu_jack_t"]["min"])
     nfg = gn["not_fitted"]; N["gnn_nf_n"] = nfg["clu_cr_t"]["n"]; N["gnn_nf_cr"] = p1(nfg["clu_cr_t"]["mean"]); N["gnn_nf_crmin"] = p1(nfg["clu_cr_t"]["min"]); N["gnn_nf_jk"] = p1(nfg["clu_jack_t"]["mean"]); N["gnn_nf_jkmin"] = p1(nfg["clu_jack_t"]["min"])
     for e in ("A1", "A2", "G1", "G2"): N["ex2_" + e] = "held" if E2[e] else "did not hold"
+    # ---- Amendment 7: paired differences
+    PC = json.load(open(os.path.join(ROOT, "results_ext", "paired_calibration.json")))
+    N["pc_n"] = PC["new"]["clu_cr_t"]["20"]["n"]; N["pc_mol_boot"] = p1(PC["mol_boot_new20"]); N["pc_cr_unc"] = p1(PC["new"]["clu_cr_t"]["20"]["uncal"]); N["pc_jk_unc"] = p1(PC["new"]["clu_jack_t"]["20"]["uncal"])
+    for me, t_ in (("clu_cr_t", "cr"), ("clu_jack_t", "jk")):
+        for m_ in (5, 20, 40, 80): N[f"pc_{t_}_cal_{m_}"] = p1(PC["new"][me][str(m_)]["cal"]); N[f"pc_{t_}_min_{m_}"] = p1(PC["new"][me][str(m_)]["mn"])
+        N[f"pc_k_{t_}_20"] = f"{PC['k'][me]['20']:.2f}"; N[f"pc_k_{t_}_5"] = f"{PC['k'][me]['5']:.2f}"; N[f"pc_lodo_{t_}_20"] = p1(PC["lodo"][me]["20"]["mean"]); N[f"pc_lodomin_{t_}_20"] = p1(PC["lodo"][me]["20"]["min"])
+        N[f"pc_sv_{t_}"] = p1(PC["svret_new20"][me]["cal"]); N[f"pc_svmin_{t_}"] = p1(PC["svret_new20"][me]["mn"]); N[f"pc_svuncal_{t_}"] = p1(PC["svret_new20"][me]["uncal"])
+    N["pc_sv_mol"] = p1(PC["svret_mol_boot20"])
+    for e in ("P1", "P2", "P3"): N["ex3_" + e] = "held" if PC[e] else "did not hold"
     return N
 if __name__ == "__main__":
     import sys; sys.path.insert(0, ROOT); N = compute(); print(len(N), "numbers"); print({k: N[k] for k in list(N)[:6]})

@@ -182,6 +182,9 @@ df_table(pd.read_csv(os.path.join(TAB, "table7_efficiency.csv")), "Table S3. Med
 add_fig("fig08_efficiency", "Figure S1. Computing time per test set.")
 add_fig("fig09_deff_vs_structure", "Figure S2. Design effect at m = 20 versus mean scaffold-cluster size (dataset medians).")
 add_fig("fig10_datasets", "Figure S3. Dataset overview: size after cleaning, singleton-scaffold fraction and largest-scaffold share.")
+for blk in MT.SI_BLOCKS:
+    if blk[0] == "h2": doc.add_heading(ent(blk[1]), level=2)
+    elif blk[0] == "p": para(blk[1])
 para("Further Supporting Information in the code package: PREREGISTRATION.md with SHA-256 and amendments; DATA_AUDIT.json; PROVENANCE.json (source URLs, SHA-256 of downloads); raw per-test-set results; the reference-verification ledger.", spacing=1.0)
 
 out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(SUB, "manuscript", "Final_Manuscript.docx")

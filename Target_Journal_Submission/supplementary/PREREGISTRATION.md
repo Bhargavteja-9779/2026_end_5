@@ -125,3 +125,10 @@ Reason: remaining gaps after Amendment 5 are (i) all data except three MoleculeN
   * G1: over all datasets, molecule-bootstrap coverage < 90%.
   * G2: calibrated cluster-robust t (k(20) from the original datasets) covers between 92% and 97% (mean over datasets), reported separately for the datasets not used to fit k.
   Outcomes are reported whether or not they hold; if G2 fails the manuscript will say that the calibration does not transfer to graph networks.
+
+---
+## Amendment 7 (2026-12-24; written BEFORE any calibration factor for paired differences was computed) - calibration for paired MAE differences (exploratory)
+Honesty note: the raw coverage of the paired-difference intervals on all datasets has already been seen (Amendments 1-6). What has not been computed is any width factor for them, so this analysis is exploratory but its factors are evaluated out of sample.
+* Series: the four pre-specified paired MAE differences (rf-lgbm, rf-ridge, knn-rf, lgbm-mlp) on the datasets of Amendments 1-6 that have them, and svr-et at m = 20 (Amendment 5 models; the graph network has no pair).
+* Factors kd(m), fitted on the original 11 datasets only, exactly as k(m) for MAE (median over datasets of the dataset-level 95th percentile of |error| / half-width, over all draws and pairs), for cluster-robust t and the jackknife.
+* Hypotheses (dataset-level means, m = 20): P1, uncalibrated molecule bootstrap < 90% (already seen, restated); P2, calibrated cluster-robust t and jackknife cover 92-97% on the 6 confirmatory datasets, the 6 Ki datasets and AqSolDB taken together (13 datasets); P3, the same for svr-et on all datasets at m = 20 not used to fit (12 plus AqSolDB). Also report m = 5, 10, 40 where available. The outcome is reported whether or not it holds.

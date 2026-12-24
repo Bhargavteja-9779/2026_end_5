@@ -83,3 +83,8 @@ Selected: Journal of Chemical Information and Modeling (ACS). Scope fit is the b
 * Negative finding: on AqSolDB the calibration falls short at m = 80 (90.1%) and 160 (86.5%); recommendations now cover m up to about 40 only.
 * Manuscript: Tables 1-11, Figures 1-8, about 8,800 words with references, 39 PDF pages; JCIM length limits remain unverified and trimming may be needed.
 * Determination unchanged: not submittable by this agent until the submitting author completes the items in section 1.
+
+## 13. Revision round 14 additions (see `review_14_paired.md`)
+* Amendment 7 (hash recorded; written before paired-difference factors were computed): calibrated paired-difference intervals covered 94.2% (cluster-robust t) and 94.6% (jackknife) on 13 datasets not used to fit the factors; the uncalibrated jackknife already covered 93.4%. Exploratory because raw paired coverage had been seen.
+* Three secondary subsections moved to the Supporting Information; main text about 8,100 words (excluding tables and references), 40 PDF pages. Length limits of JCIM are unverified.
+* Determination unchanged: not submittable by this agent until the submitting author completes the items in section 1.

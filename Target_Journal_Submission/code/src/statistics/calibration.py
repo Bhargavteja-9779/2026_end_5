@@ -5,12 +5,12 @@ import os, glob, json, numpy as np, pandas as pd
 from src.common import RESULTS, ROOT
 SYM = ["clu_cr_t", "clu_jack_t"]
 
-def ratios(cov_dir, fmax=0.10):
+def ratios(cov_dir, fmax=0.10, prefix="mae:"):
     out = {}   # (dataset, m, method) -> array of |err| / (w/2)
     for f in sorted(glob.glob(os.path.join(cov_dir, "*_main_scaffold_scaffold_m*_n0_B500.npz"))):
         z = np.load(f, allow_pickle=True)
         if float(z["f"]) > fmax: continue
-        names = [str(x) for x in z["names"]]; meth = [str(x) for x in z["methods"]]; cols = [i for i, n in enumerate(names) if n.startswith("mae:")]
+        names = [str(x) for x in z["names"]]; meth = [str(x) for x in z["methods"]]; cols = [i for i, n in enumerate(names) if n.startswith(prefix)]
         err, W = np.abs(z["err"][:, cols]), z["width"][:, :, cols]
         for me in SYM:
             w = W[:, meth.index(me), :]; r = np.where(w > 0, err / (w / 2.0), np.inf); out.setdefault((str(z["dataset"]), int(z["m"]), me), []).append(r.ravel())
